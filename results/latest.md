@@ -1,88 +1,64 @@
-# Daily MACD touch forecast - 2026-12-02
+# Daily MACD touch forecast - 2026-12-03
 
 Stocks whose daily MACD is below its signal line and is likely (>= 70%) to touch (gap <= 5% of |signal|) or cross it at the next close. Required change = move from the last close to the target price.
 
-**80 stocks**
+**56 stocks**
 
 | Ticker | Name | Close | Target close | Required change | Probability | Gap today |
 |---|---|---:|---:|---:|---:|---:|
-| BIDU | Baidu, Inc. - American Depositary Shares | 65.69 | 62.3 | -5.16% | 94% | 5.0% |
-| QDEL | QuidelOrtho Corporation - Common Stock | 9.03 | 8.1 | -10.34% | 94% | 5.7% |
-| FUBO | FuboTV Inc. Class A Common Stock | 5.88 | 5.42 | -7.89% | 94% | 7.9% |
-| ANDE | The Andersons, Inc. - Common Stock | 44.0 | 41.26 | -6.22% | 94% | 5.9% |
-| XOS | Xos, Inc. - Common Stock | 1.45 | 1.3 | -10.14% | 94% | 6.1% |
-| PCSA | Processa Pharmaceuticals, Inc. - Common  | 1.77 | 1.56 | -11.65% | 94% | 10.0% |
-| SSL | Sasol Ltd. American Depositary Shares | 12.19 | 11.48 | -5.77% | 94% | 6.1% |
-| SLSR | Solaris Resources Inc. Common Shares | 5.57 | 5.25 | -5.82% | 93% | 6.3% |
-| PRE | Prenetics Global Limited - Class A Ordin | 10.16 | 9.02 | -11.18% | 93% | 5.9% |
-| HUYA | HUYA Inc. American depositary shares, ea | 2.05 | 1.95 | -4.78% | 92% | 5.1% |
-| KLC | KinderCare Learning Companies, Inc. Comm | 1.19 | 1.07 | -10.44% | 92% | 5.2% |
-| SOFI | SoFi Technologies, Inc.  - Common Stock | 13.86 | 13.2 | -4.78% | 91% | 5.7% |
-| JPM | JP Morgan Chase & Co. Common Stock | 326.11 | 319.81 | -1.93% | 90% | 5.0% |
-| API | Agora, Inc. - ADS | 3.34 | 3.21 | -3.97% | 90% | 6.7% |
-| ANGI | Angi Inc. - Class A Common Stock | 5.5 | 5.16 | -6.19% | 89% | 8.1% |
-| NIU | Niu Technologies - American Depositary S | 1.45 | 1.4 | -3.38% | 88% | 5.1% |
-| OPHC | OptimumBank Holdings, Inc. Common Stock | 8.52 | 8.28 | -2.77% | 88% | 7.6% |
-| EGY | VAALCO Energy, Inc.  Common Stock | 4.75 | 4.62 | -2.83% | 88% | 6.0% |
-| AZ | A2Z Cust2Mate Solutions Corp. - Common S | 5.18 | 4.91 | -5.18% | 88% | 6.0% |
-| ING | ING Group, N.V. Common Stock | 30.54 | 29.91 | -2.06% | 88% | 6.3% |
-| TEM | Tempus AI, Inc. - Class A Common Stock | 63.22 | 59.17 | -6.40% | 88% | 8.5% |
-| AMD | Advanced Micro Devices, Inc. - Common St | 461.83 | 432.65 | -6.32% | 87% | 5.3% |
-| QSI | Quantum-Si Incorporated - Class A Common | 1.07 | 0.96 | -10.54% | 87% | 8.2% |
-| AIRO | AIRO Group Holdings, Inc. - Common Stock | 3.58 | 3.38 | -5.35% | 87% | 7.1% |
-| TS | Tenaris S.A. American Depositary Shares | 58.32 | 57.11 | -2.08% | 86% | 7.9% |
-| MATX | Matson, Inc. Common Stock | 196.99 | 193.0 | -2.02% | 86% | 9.1% |
-| BNC | BNB Standard Corporation - Common Stock | 3.07 | 2.87 | -6.75% | 86% | 7.0% |
-| TRAK | ReposiTrak, Inc. Common Stock | 5.97 | 5.8 | -2.91% | 86% | 6.0% |
-| RXT | Rackspace Technology, Inc. - Common Stoc | 1.97 | 1.83 | -6.67% | 84% | 6.5% |
-| ETR | Entergy Corporation Common Stock | 110.37 | 109.19 | -1.07% | 84% | 20.3% |
-| JXN | Jackson Financial Inc. Class A Common St | 134.39 | 132.3 | -1.56% | 84% | 9.6% |
-| LXU | LSB Industries, Inc. Common Stock | 9.97 | 9.7 | -2.72% | 84% | 14.9% |
-| HWC | Hancock Whitney Corporation - Common Sto | 59.92 | 58.99 | -1.56% | 83% | 7.1% |
-| MSCI | MSCI Inc. Common Stock | 664.98 | 654.5 | -1.58% | 83% | 9.8% |
-| SPRU | Spruce Power Holding Corporation Class A | 1.05 | 0.99 | -5.64% | 83% | 7.1% |
-| FRPT | Freshpet, Inc. - Common Stock | 66.66 | 65.06 | -2.40% | 83% | 31.2% |
-| NEOG | Neogen Corporation - Common Stock | 10.75 | 10.5 | -2.30% | 81% | 9.1% |
-| TPB | Turning Point Brands, Inc. Common Stock | 46.92 | 45.61 | -2.78% | 81% | 5.8% |
-| AER | AerCap Holdings N.V. Ordinary Shares | 177.52 | 175.38 | -1.21% | 81% | 5.1% |
-| EVEX | Eve Holding, Inc. Common Stock | 1.33 | 1.27 | -4.24% | 81% | 6.3% |
-| ERO | Ero Copper Corp. Common Shares | 21.94 | 21.23 | -3.24% | 81% | 7.3% |
-| WFC | Wells Fargo & Company Common Stock | 82.71 | 81.75 | -1.16% | 80% | 10.8% |
-| TUSK | Mammoth Energy Services, Inc. - Common S | 3.17 | 3.1 | -2.15% | 80% | 16.6% |
-| GDOT | Green Dot Corporation Class A Common Sto | 11.03 | 10.88 | -1.37% | 79% | 8.3% |
-| AMBR | Amber International Holding Limited - Am | 1.18 | 1.02 | -13.25% | 79% | 10.5% |
-| UWMC | UWM Holdings Corporation Class A Common  | 1.23 | 1.18 | -3.87% | 78% | 9.3% |
-| PPL | PPL Corporation Common Stock | 35.79 | 35.56 | -0.67% | 77% | 15.1% |
-| CAAP | Corporacion America Airports SA Common S | 23.25 | 22.9 | -1.52% | 77% | 6.3% |
-| BTI | British American Tobacco  Industries, p. | 60.66 | 60.0 | -1.08% | 77% | 8.1% |
-| APYX | Apyx Medical Corporation - Common Stock | 2.56 | 2.48 | -2.89% | 77% | 5.3% |
-| HYT | Blackrock Corporate High Yield Fund, Inc | 7.66 | 7.62 | -0.47% | 76% | 6.6% |
-| KAI | Kadant Inc Common Stock | 290.08 | 285.5 | -1.58% | 76% | 5.1% |
-| RELX | RELX PLC PLC American Depositary Shares  | 40.79 | 40.33 | -1.12% | 76% | 6.7% |
-| VOD | Vodafone Group Plc - American Depositary | 14.06 | 13.92 | -1.06% | 76% | 11.5% |
-| VGZ | Vista Gold Corp Common Stock | 2.47 | 2.41 | -2.23% | 74% | 13.7% |
-| SDGR | Schrodinger, Inc. - Common Stock | 27.83 | 26.79 | -3.73% | 74% | 25.9% |
-| VOYG | Voyager Technologies, Inc. Class A Commo | 20.47 | 19.76 | -3.43% | 74% | 9.1% |
-| UP | Wheels Up Experience Inc. Class A Common | 1.36 | 1.32 | -3.01% | 74% | 6.6% |
-| BRKR | Bruker Corporation - Common Stock | 61.94 | 60.5 | -2.32% | 74% | 32.4% |
-| SPH | Suburban Propane Partners, L.P. Common S | 16.98 | 16.87 | -0.67% | 74% | 17.8% |
-| WEST | Westrock Coffee Company - Common Stock | 8.05 | 7.89 | -2.05% | 73% | 12.9% |
-| FLX | BingEx Limited - American Depositary Sha | 1.54 | 1.48 | -4.11% | 73% | 37.2% |
-| MRVI | Maravai LifeSciences Holdings, Inc. - Cl | 7.47 | 7.3 | -2.34% | 73% | 24.3% |
-| DB | Deutsche Bank AG Common Stock | 34.06 | 33.63 | -1.25% | 73% | 13.5% |
-| MFC | Manulife Financial Corporation Common St | 42.8 | 42.51 | -0.69% | 73% | 11.8% |
-| HFFG | HF Foods Group Inc. - Common Stock | 1.44 | 1.43 | -0.98% | 72% | 6.2% |
-| SO | Southern Company (The) Common Stock | 95.57 | 95.05 | -0.54% | 72% | 5.5% |
-| MCRI | Monarch Casino & Resort, Inc. - Common S | 105.43 | 104.71 | -0.68% | 72% | 5.3% |
-| SEIC | SEI Investments Company - Common Stock | 106.08 | 105.35 | -0.70% | 72% | 30.7% |
-| HSTM | HealthStream, Inc. - Common Stock | 25.76 | 25.5 | -1.03% | 72% | 6.3% |
-| ASGI | abrdn Global Infrastructure Income Fund  | 20.38 | 20.18 | -0.98% | 72% | 33.8% |
-| PIPR | Piper Sandler Companies Common Stock | 62.99 | 62.25 | -1.17% | 72% | 7.7% |
-| GBX | Greenbrier Companies, Inc. (The) Common  | 38.3 | 37.9 | -1.05% | 72% | 10.3% |
-| SKYA | SkyAI, Inc. - Common Stock | 2.81 | 2.6 | -7.34% | 71% | 46.4% |
-| NTWK | NETSOL Technologies Inc. - Common Stock | 4.34 | 4.23 | -2.61% | 71% | 10.3% |
-| MC | Moelis & Company Class A Common Stock | 53.06 | 52.55 | -0.95% | 71% | 7.2% |
-| UBS | UBS Group AG Registered Ordinary Shares | 45.43 | 45.06 | -0.81% | 71% | 5.6% |
-| SCL | Stepan Company Common Stock | 66.95 | 66.48 | -0.71% | 71% | 5.1% |
-| UFI | Unifi, Inc. New Common Stock | 5.86 | 5.77 | -1.39% | 71% | 18.6% |
-| ASTL | Algoma Steel Group Inc. - Common Shares | 5.19 | 5.1 | -1.65% | 70% | 8.9% |
+| ALTO | Alto Ingredients, Inc. - Common Stock | 3.24 | 3.07 | -5.28% | 94% | 5.5% |
+| CM | Canadian Imperial Bank of Commerce Commo | 108.89 | 105.73 | -2.90% | 94% | 10.1% |
+| VREX | Varex Imaging Corporation - Common Stock | 18.1 | 17.81 | -1.58% | 94% | 5.6% |
+| MINE | Mayfair Gold Corp. Common Shares | 2.03 | 1.87 | -7.94% | 94% | 5.1% |
+| DTST | Data Storage Corporation - Common Stock | 2.1 | 1.89 | -10.18% | 94% | 5.7% |
+| ARKO | ARKO Corp. - Common Stock | 3.5 | 3.3 | -5.80% | 94% | 5.6% |
+| PSFE | Paysafe Limited Common Shares | 2.71 | 2.38 | -12.31% | 93% | 5.4% |
+| BALY | Bally's Corporation Common Stock | 9.41 | 8.71 | -7.47% | 92% | 5.8% |
+| SKM | SK Telecom Co., Ltd. Common Stock | 29.55 | 28.06 | -5.06% | 92% | 8.0% |
+| LOAR | Loar Holdings Inc. Common Stock | 72.3 | 69.61 | -3.72% | 90% | 15.0% |
+| CLOV | Clover Health Investments, Corp.  - Clas | 4.15 | 3.93 | -5.31% | 90% | 9.7% |
+| CHA | Chagee Holdings Limited - American Depos | 13.0 | 12.37 | -4.86% | 90% | 37.3% |
+| XAIR | Beyond Air, Inc. - Common Stock | 1.4 | 1.31 | -6.70% | 89% | 6.9% |
+| ODD | ODDITY Tech Ltd. - Class A Ordinary Shar | 13.74 | 12.9 | -6.11% | 89% | 6.0% |
+| DK | Delek US Holdings, Inc. Common Stock | 56.03 | 53.7 | -4.15% | 88% | 5.9% |
+| CCU | Compania Cervecerias Unidas, S.A. Common | 10.03 | 9.82 | -2.11% | 88% | 5.7% |
+| TVA | Texas Ventures Acquisition III Corp - Cl | 10.73 | 10.71 | -0.15% | 88% | 5.2% |
+| AYI | Acuity Inc. Common Stock | 333.43 | 325.83 | -2.28% | 88% | 70.9% |
+| NEOV | NeoVolta Inc. - Common Stock | 2.25 | 2.07 | -8.19% | 87% | 8.2% |
+| UP | Wheels Up Experience Inc. Class A Common | 1.26 | 1.19 | -5.64% | 86% | 5.4% |
+| DLR | Digital Realty Trust, Inc. Common Stock | 171.25 | 167.65 | -2.10% | 86% | 5.2% |
+| MEOH | Methanex Corporation - Common Stock | 66.14 | 64.38 | -2.66% | 84% | 11.5% |
+| FLUT | Flutter Entertainment plc Ordinary Share | 71.06 | 69.05 | -2.83% | 84% | 8.5% |
+| AUPH | Aurinia Pharmaceuticals Inc - Common Sha | 14.87 | 14.62 | -1.69% | 84% | 6.2% |
+| HRTG | Heritage Insurance Holdings, Inc. Common | 32.0 | 31.52 | -1.49% | 84% | 5.4% |
+| UFI | Unifi, Inc. New Common Stock | 5.79 | 5.63 | -2.77% | 84% | 7.9% |
+| LECO | Lincoln Electric Holdings, Inc. - Common | 269.08 | 263.55 | -2.06% | 84% | 8.7% |
+| UTI | Universal Technical Institute Inc Common | 20.4 | 19.65 | -3.68% | 83% | 9.1% |
+| DMRC | Digimarc Corporation - Common Stock | 6.33 | 6.0 | -5.20% | 82% | 9.7% |
+| BYRN | Byrna Technologies, Inc. - Common Stock | 3.21 | 3.1 | -3.44% | 80% | 5.8% |
+| CCEP | Coca-Cola Europacific Partners plc - Ord | 121.0 | 119.73 | -1.05% | 78% | 8.3% |
+| PM | Philip Morris International Inc Common S | 188.05 | 186.01 | -1.08% | 77% | 12.0% |
+| IRM | Iron Mountain Incorporated (Delaware)Com | 106.81 | 105.2 | -1.51% | 76% | 5.2% |
+| CASY | Caseys General Stores, Inc. - Common Sto | 710.59 | 702.96 | -1.07% | 76% | 5.7% |
+| OHI | Omega Healthcare Investors, Inc. Common  | 47.56 | 47.15 | -0.87% | 76% | 28.8% |
+| MSGM | Motorsport Games Inc. - Class A Common S | 3.36 | 3.27 | -2.75% | 76% | 7.2% |
+| CGBD | Carlyle Secured Lending, Inc. - Closed E | 10.85 | 10.76 | -0.87% | 75% | 15.9% |
+| PAYC | Paycom Software, Inc. Common Stock | 248.94 | 245.8 | -1.26% | 75% | 25.1% |
+| NRC | NRC Health - Common Stock | 27.17 | 26.67 | -1.85% | 75% | 5.3% |
+| RRX | Regal Rexnord Corporation Common Stock | 170.01 | 166.63 | -1.99% | 75% | 5.5% |
+| DVA | DaVita Inc. Common Stock | 162.8 | 160.37 | -1.49% | 74% | 7.2% |
+| HE | Hawaiian Electric Industries, Inc. Commo | 8.01 | 7.92 | -1.15% | 74% | 5.0% |
+| EZPW | EZCORP, Inc. - Class A Non-Voting Common | 23.95 | 23.58 | -1.54% | 74% | 7.1% |
+| BZUN | Baozun Inc. - American Depositary Shares | 3.0 | 2.93 | -2.26% | 74% | 13.0% |
+| MCS | Marcus Corporation (The) Common Stock | 26.1 | 25.88 | -0.85% | 73% | 7.0% |
+| ACN | Accenture plc Class A Ordinary Shares (I | 249.7 | 244.91 | -1.92% | 73% | 48.5% |
+| PACB | Pacific Biosciences of California, Inc.  | 1.76 | 1.69 | -3.84% | 73% | 10.8% |
+| BRCC | BRC Inc. Class A Common Stock | 7.39 | 7.21 | -2.50% | 73% | 9.4% |
+| SRTA | Strata Critical Medical, Inc. - Class A  | 5.19 | 5.09 | -1.97% | 72% | 20.8% |
+| AII | American Integrity Insurance Group, Inc. | 29.72 | 29.41 | -1.03% | 72% | 5.7% |
+| HRI | Herc Holdings Inc. Common Stock  | 157.36 | 153.65 | -2.36% | 72% | 76.4% |
+| ECHO | EchoStar Corporation - Common stock | 93.53 | 92.03 | -1.60% | 72% | 9.5% |
+| LIF | Life360, Inc. - Common Stock | 41.63 | 41.03 | -1.45% | 72% | 12.0% |
+| NHC | National HealthCare Corporation Common S | 189.16 | 187.19 | -1.04% | 72% | 7.9% |
+| SRTS | Sensus Healthcare, Inc. - Common Stock | 2.21 | 2.16 | -2.31% | 71% | 9.2% |
+| SEZL | Sezzle Inc. - Common Stock | 156.67 | 153.99 | -1.71% | 70% | 6.0% |
