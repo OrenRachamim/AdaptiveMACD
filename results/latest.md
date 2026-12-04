@@ -1,4 +1,4 @@
-# Daily MACD touch forecast - 2026-12-03
+# Daily MACD touch forecast - 2026-12-04
 
 Stocks whose daily MACD is below its signal line and is likely (>= 70%) to touch (gap <= 5% of |signal|) or cross it at the next close. Required change = move from the last close to the target price.
 
@@ -22,7 +22,7 @@ Stocks whose daily MACD is below its signal line and is likely (>= 70%) to touch
 | ODD | ODDITY Tech Ltd. - Class A Ordinary Shar | 13.74 | 12.9 | -6.11% | 89% | 6.0% |
 | DK | Delek US Holdings, Inc. Common Stock | 56.03 | 53.7 | -4.15% | 88% | 5.9% |
 | CCU | Compania Cervecerias Unidas, S.A. Common | 10.03 | 9.82 | -2.11% | 88% | 5.7% |
-| TVA | Texas Ventures Acquisition III Corp - Cl | 10.73 | 10.71 | -0.15% | 88% | 5.2% |
+| TVA | Texas Ventures Acquisition III Corp - Cl | 10.73 | 10.71 | -0.15% | 88% | 5.1% |
 | AYI | Acuity Inc. Common Stock | 333.43 | 325.83 | -2.28% | 88% | 70.9% |
 | NEOV | NeoVolta Inc. - Common Stock | 2.25 | 2.07 | -8.19% | 87% | 8.2% |
 | UP | Wheels Up Experience Inc. Class A Common | 1.26 | 1.19 | -5.64% | 86% | 5.4% |
@@ -32,7 +32,7 @@ Stocks whose daily MACD is below its signal line and is likely (>= 70%) to touch
 | AUPH | Aurinia Pharmaceuticals Inc - Common Sha | 14.87 | 14.62 | -1.69% | 84% | 6.2% |
 | HRTG | Heritage Insurance Holdings, Inc. Common | 32.0 | 31.52 | -1.49% | 84% | 5.4% |
 | UFI | Unifi, Inc. New Common Stock | 5.79 | 5.63 | -2.77% | 84% | 7.9% |
-| LECO | Lincoln Electric Holdings, Inc. - Common | 269.08 | 263.55 | -2.06% | 84% | 8.7% |
+| LECO | Lincoln Electric Holdings, Inc. - Common | 269.09 | 263.55 | -2.06% | 84% | 8.7% |
 | UTI | Universal Technical Institute Inc Common | 20.4 | 19.65 | -3.68% | 83% | 9.1% |
 | DMRC | Digimarc Corporation - Common Stock | 6.33 | 6.0 | -5.20% | 82% | 9.7% |
 | BYRN | Byrna Technologies, Inc. - Common Stock | 3.21 | 3.1 | -3.44% | 80% | 5.8% |

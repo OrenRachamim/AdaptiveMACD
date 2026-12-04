@@ -1,0 +1,57 @@
+ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
+ALTO,"Alto Ingredients, Inc. - Common Stock",NASDAQ,2026-12-03,touch,3.24,3.07,-5.28,0.944,5.5,2.66,-0.1495,-0.0079,1055556
+CM,Canadian Imperial Bank of Commerce Common Stock,NYSE,2026-12-03,touch,108.89,105.73,-2.9,0.944,10.1,1.51,-2.4836,-0.2273,910354
+VREX,Varex Imaging Corporation - Common Stock,NASDAQ,2026-12-03,touch,18.1,17.81,-1.58,0.944,5.6,0.6,-0.1331,-0.0071,776752
+MINE,Mayfair Gold Corp. Common Shares,NYSE American,2026-12-03,touch,2.03,1.87,-7.94,0.944,5.1,3.92,-0.1434,-0.007,136738
+DTST,Data Storage Corporation - Common Stock,NASDAQ,2026-12-03,touch,2.1,1.89,-10.18,0.944,5.7,4.9,-0.2618,-0.0141,133554
+ARKO,ARKO Corp. - Common Stock,NASDAQ,2026-12-03,touch,3.5,3.3,-5.8,0.942,5.6,3.25,-0.1833,-0.0097,705610
+PSFE,Paysafe Limited Common Shares,NYSE,2026-12-03,touch,2.71,2.38,-12.31,0.932,5.4,7.32,-0.7904,-0.0407,548168
+BALY,Bally's Corporation Common Stock,NYSE,2026-12-03,touch,9.41,8.71,-7.47,0.922,5.8,4.77,-0.9729,-0.0535,86166
+SKM,"SK Telecom Co., Ltd. Common Stock",NYSE,2026-12-03,touch,29.55,28.06,-5.06,0.921,8.0,3.23,-1.2737,-0.0938,1908860
+LOAR,Loar Holdings Inc. Common Stock,NYSE,2026-12-03,touch,72.3,69.61,-3.72,0.901,15.0,2.76,0.3325,-0.0586,982346
+CLOV,"Clover Health Investments, Corp.  - Class A Common stock",NASDAQ,2026-12-03,touch,4.15,3.93,-5.31,0.9,9.7,3.99,-0.1956,-0.0173,4579938
+CHA,"Chagee Holdings Limited - American Depositary Shares, each representing 1 Class A ordinary share",NASDAQ,2026-12-03,touch,13.0,12.37,-4.86,0.896,37.3,3.75,-0.1064,-0.0289,915178
+XAIR,"Beyond Air, Inc. - Common Stock",NASDAQ,2026-12-03,touch,1.4,1.31,-6.7,0.887,6.9,5.62,-0.2824,-0.0182,67670
+ODD,ODDITY Tech Ltd. - Class A Ordinary Shares,NASDAQ,2026-12-03,touch,13.74,12.9,-6.11,0.886,6.0,5.17,-1.7288,-0.0985,810126
+DK,"Delek US Holdings, Inc. Common Stock",NYSE,2026-12-03,touch,56.03,53.7,-4.15,0.885,5.9,3.53,-4.1969,-0.2356,1716426
+CCU,"Compania Cervecerias Unidas, S.A. Common Stock",NYSE,2026-12-03,touch,10.03,9.82,-2.11,0.882,5.7,1.85,-0.2252,-0.0122,138398
+TVA,Texas Ventures Acquisition III Corp - Class A Ordinary Share,NASDAQ,2026-12-03,touch,10.73,10.71,-0.15,0.88,5.1,0.13,0.0157,-0.0009,85656
+AYI,Acuity Inc. Common Stock,NYSE,2026-12-03,touch,333.43,325.83,-2.28,0.875,70.9,2.06,0.1501,-0.3658,326742
+NEOV,NeoVolta Inc. - Common Stock,NASDAQ,2026-12-03,touch,2.25,2.07,-8.19,0.87,8.2,7.61,-0.1161,-0.0088,1152448
+UP,Wheels Up Experience Inc. Class A Common Stock,NYSE,2026-12-03,touch,1.26,1.19,-5.64,0.859,5.4,5.56,-0.461,-0.0236,106158
+DLR,"Digital Realty Trust, Inc. Common Stock",NYSE,2026-12-03,touch,171.25,167.65,-2.1,0.855,5.2,2.12,-2.6615,-0.1306,2463072
+MEOH,Methanex Corporation - Common Stock,NASDAQ,2026-12-03,touch,66.14,64.38,-2.66,0.842,11.5,2.9,-0.0735,-0.0076,697568
+FLUT,Flutter Entertainment plc Ordinary Shares,NYSE,2026-12-03,touch,71.06,69.05,-2.83,0.841,8.5,3.09,-3.2641,-0.2566,2893218
+AUPH,Aurinia Pharmaceuticals Inc - Common Shares,NASDAQ,2026-12-03,touch,14.87,14.62,-1.69,0.839,6.2,1.87,-0.4497,-0.0264,954596
+HRTG,"Heritage Insurance Holdings, Inc. Common Stock",NYSE,2026-12-03,touch,32.0,31.52,-1.49,0.836,5.4,1.68,-0.792,-0.0406,225628
+UFI,"Unifi, Inc. New Common Stock",NYSE,2026-12-03,touch,5.79,5.63,-2.77,0.836,7.9,3.13,-0.1213,-0.0089,103604
+LECO,"Lincoln Electric Holdings, Inc. - Common Shares",NASDAQ,2026-12-03,touch,269.09,263.55,-2.06,0.835,8.7,2.33,-2.4075,-0.1924,338474
+UTI,Universal Technical Institute Inc Common Stock,NYSE,2026-12-03,touch,20.4,19.65,-3.68,0.832,9.1,4.22,-0.5182,-0.0433,1473434
+DMRC,Digimarc Corporation - Common Stock,NASDAQ,2026-12-03,touch,6.33,6.0,-5.2,0.82,9.7,6.32,-0.3555,-0.0313,178470
+BYRN,"Byrna Technologies, Inc. - Common Stock",NASDAQ,2026-12-03,touch,3.21,3.1,-3.44,0.795,5.8,4.76,-0.2641,-0.0144,412270
+CCEP,Coca-Cola Europacific Partners plc - Ordinary Shares,NASDAQ,2026-12-03,touch,121.0,119.73,-1.05,0.779,8.3,1.56,1.7055,-0.1548,1730090
+PM,Philip Morris International Inc Common Stock,NYSE,2026-12-03,touch,188.05,186.01,-1.08,0.768,12.0,1.69,-3.9018,-0.4183,5157122
+IRM,Iron Mountain Incorporated (Delaware)Common Stock REIT,NYSE,2026-12-03,touch,106.81,105.2,-1.51,0.762,5.2,2.42,-1.9518,-0.0965,1569152
+CASY,"Caseys General Stores, Inc. - Common Stock",NASDAQ,2026-12-03,touch,710.59,702.96,-1.07,0.76,5.7,1.74,5.3589,-0.3258,460800
+OHI,"Omega Healthcare Investors, Inc. Common Stock",NYSE,2026-12-03,touch,47.56,47.15,-0.87,0.757,28.8,1.43,0.0502,-0.0203,2021730
+MSGM,Motorsport Games Inc. - Class A Common Stock,NASDAQ,2026-12-03,touch,3.36,3.27,-2.75,0.756,7.2,4.55,-0.3427,-0.0231,69762
+CGBD,"Carlyle Secured Lending, Inc. - Closed End Fund",NASDAQ,2026-12-03,touch,10.85,10.76,-0.87,0.752,15.9,1.48,-0.0154,-0.0021,456252
+PAYC,"Paycom Software, Inc. Common Stock",NYSE,2026-12-03,touch,248.94,245.8,-1.26,0.75,25.1,2.15,-0.8739,-0.1753,788292
+NRC,NRC Health - Common Stock,NASDAQ,2026-12-03,touch,27.17,26.67,-1.85,0.747,5.3,3.21,0.7904,-0.0442,115228
+RRX,Regal Rexnord Corporation Common Stock,NYSE,2026-12-03,touch,170.01,166.63,-1.99,0.746,5.5,3.47,0.541,-0.0314,1143668
+DVA,DaVita Inc. Common Stock,NYSE,2026-12-03,touch,162.8,160.37,-1.49,0.745,7.2,2.61,-5.5915,-0.3757,739974
+HE,"Hawaiian Electric Industries, Inc. Common Stock",NYSE,2026-12-03,touch,8.01,7.92,-1.15,0.743,5.0,2.04,-0.2091,-0.01,3634658
+EZPW,"EZCORP, Inc. - Class A Non-Voting Common Stock",NASDAQ,2026-12-03,touch,23.95,23.58,-1.54,0.743,7.1,2.73,-1.5568,-0.1029,877684
+BZUN,Baozun Inc. - American Depositary Shares,NASDAQ,2026-12-03,touch,3.0,2.93,-2.26,0.743,13.0,4.03,-0.1388,-0.0159,329722
+MCS,Marcus Corporation (The) Common Stock,NYSE,2026-12-03,touch,26.1,25.88,-0.85,0.734,7.0,1.61,-0.4171,-0.0272,197544
+ACN,Accenture plc Class A Ordinary Shares (Ireland),NYSE,2026-12-03,touch,249.7,244.91,-1.92,0.732,48.5,3.66,0.6155,-0.58,6339718
+PACB,"Pacific Biosciences of California, Inc. - Common Stock",NASDAQ,2026-12-03,touch,1.76,1.69,-3.84,0.73,10.8,7.44,-0.1355,-0.0132,15634240
+BRCC,BRC Inc. Class A Common Stock,NYSE,2026-12-03,touch,7.39,7.21,-2.5,0.729,9.4,4.88,-0.8021,-0.0692,143328
+SRTA,"Strata Critical Medical, Inc. - Class A Common Stock",NASDAQ,2026-12-03,touch,5.19,5.09,-1.97,0.723,20.8,4.0,0.007,-0.0018,1077510
+AII,"American Integrity Insurance Group, Inc. Common Stock",NYSE,2026-12-03,touch,29.72,29.41,-1.03,0.72,5.7,2.14,0.3616,-0.022,200556
+HRI,Herc Holdings Inc. Common Stock ,NYSE,2026-12-03,touch,157.36,153.65,-2.36,0.719,76.4,4.95,0.0986,-0.3186,607062
+ECHO,EchoStar Corporation - Common stock,NASDAQ,2026-12-03,touch,93.53,92.03,-1.6,0.716,9.5,3.44,-0.6954,-0.0602,4241832
+LIF,"Life360, Inc. - Common Stock",NASDAQ,2026-12-03,touch,41.63,41.03,-1.45,0.716,12.0,3.12,-0.9106,-0.0974,723858
+NHC,National HealthCare Corporation Common Stock,NYSE American,2026-12-03,touch,189.16,187.19,-1.04,0.716,7.9,2.24,-8.1421,-0.5964,122810
+SRTS,"Sensus Healthcare, Inc. - Common Stock",NASDAQ,2026-12-03,touch,2.21,2.16,-2.31,0.706,9.2,5.3,-0.2043,-0.0173,274850
+SEZL,Sezzle Inc. - Common Stock,NASDAQ,2026-12-03,touch,156.67,153.99,-1.71,0.701,6.0,4.03,4.4461,-0.2825,565916
