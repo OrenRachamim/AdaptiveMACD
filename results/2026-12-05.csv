@@ -1,0 +1,34 @@
+ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
+GDHG,Golden Heaven Group Holdings Ltd.  - Class A Ordinary Shares,NASDAQ,2026-12-04,touch,3.56,-3.7,-204.01,0.944,6.8,18.73,-21.7405,-1.3804,133862
+CATO,Cato Corporation (The) Class A Common Stock,NYSE,2026-12-04,touch,1.83,1.74,-4.9,0.944,5.0,2.54,-0.1406,-0.0067,61336
+ULTA,"Ulta Beauty, Inc. - Common Stock",NASDAQ,2026-12-04,touch,673.89,653.65,-3.0,0.919,5.2,1.95,8.6568,-0.4732,472902
+HQY,"HealthEquity, Inc. - Common Stock",NASDAQ,2026-12-04,touch,101.12,97.87,-3.21,0.918,8.4,2.1,-0.4034,-0.0313,865238
+PD,"PagerDuty, Inc. Common Stock",NYSE,2026-12-04,touch,15.54,14.9,-4.11,0.917,7.1,2.71,-0.3123,-0.0207,1563336
+SJM,The J.M. Smucker Company Common Stock,NYSE,2026-12-04,touch,136.16,132.74,-2.51,0.916,5.1,1.66,1.0419,-0.0556,1277294
+NIQ,NIQ Global Intelligence plc Ordinary Shares,NYSE,2026-12-04,touch,17.59,16.91,-3.87,0.912,9.0,2.64,-0.6091,-0.0502,1306700
+GORO,Goldgroup Mining Inc. Common Shares,NYSE American,2026-12-04,touch,3.08,2.91,-5.41,0.898,9.8,4.11,-0.0975,-0.0087,1100028
+REG,Regency Centers Corporation - Common Stock,NASDAQ,2026-12-04,touch,76.22,75.17,-1.38,0.894,6.8,1.09,0.157,-0.0115,1819288
+HRB,"H&R Block, Inc. Common Stock",NYSE,2026-12-04,touch,49.08,47.65,-2.92,0.886,23.5,2.45,-0.6257,-0.119,1829616
+UAA,"Under Armour, Inc. Class A Common Stock",NYSE,2026-12-04,touch,4.8,4.64,-3.33,0.866,5.5,3.15,-0.0782,-0.0041,9698536
+SGP,"SpyGlass Pharma, Inc. - Common Stock",NASDAQ,2026-12-04,touch,35.3,33.86,-4.08,0.864,12.3,3.91,0.6276,-0.0878,114026
+EXEL,"Exelixis, Inc. - Common Stock",NASDAQ,2026-12-04,touch,70.32,69.02,-1.84,0.859,8.4,1.81,0.7324,-0.0673,2474576
+PHI,PLDT Inc. Sponsored ADR,NYSE,2026-12-04,touch,14.38,14.04,-2.35,0.859,5.4,2.31,-0.907,-0.0465,248548
+NGVC,"Natural Grocers by Vitamin Cottage, Inc. Common Stock",NYSE,2026-12-04,touch,27.43,26.77,-2.4,0.856,7.9,2.4,-0.7069,-0.0519,116976
+AMN,AMN Healthcare Services Inc,NYSE,2026-12-04,touch,36.11,34.54,-4.36,0.854,10.6,4.4,-1.7465,-0.1675,828534
+FAST,Fastenal Company - Common Stock,NASDAQ,2026-12-04,touch,54.33,53.62,-1.3,0.853,5.5,1.32,0.2846,-0.0165,7620102
+NIU,Niu Technologies - American Depositary Shares,NASDAQ,2026-12-04,touch,1.39,1.36,-2.23,0.822,5.0,2.68,-0.1105,-0.0053,132158
+MEDP,"Medpace Holdings, Inc. - Common Stock",NASDAQ,2026-12-04,touch,638.37,627.16,-1.76,0.821,14.6,2.13,-5.8056,-0.7393,277066
+RY,Royal Bank Of Canada Common Stock,NYSE,2026-12-04,touch,189.5,187.57,-1.02,0.817,8.5,1.26,-3.5004,-0.2755,1231182
+VEEV,Veeva Systems Inc. Class A Common Stock,NYSE,2026-12-04,touch,274.73,270.58,-1.51,0.807,10.3,1.96,-8.2073,-0.7695,1509642
+PRGO,Perrigo Company plc Ordinary Shares,NYSE,2026-12-04,touch,16.67,16.33,-2.04,0.8,12.5,2.75,0.11,-0.0158,2271308
+GDOT,"Green Dot Corporation Class A Common Stock, $0.001 par value",NYSE,2026-12-04,touch,10.78,10.63,-1.38,0.797,5.6,1.88,-0.3843,-0.0205,400200
+LTC,"LTC Properties, Inc. Common Stock",NYSE,2026-12-04,touch,43.32,42.88,-1.02,0.79,22.2,1.45,-0.3124,-0.0568,662514
+STAA,STAAR Surgical Company - Common Stock,NASDAQ,2026-12-04,touch,26.14,25.53,-2.33,0.788,15.1,3.33,0.2454,-0.0435,665046
+NDLS,Noodles & Company - Class A Common Stock,NASDAQ,2026-12-04,touch,7.22,6.96,-3.61,0.785,7.5,5.22,-1.6524,-0.1149,52700
+ACT,"Enact Holdings, Inc. - Common Stock",NASDAQ,2026-12-04,touch,44.53,44.08,-1.02,0.77,7.2,1.58,-0.6666,-0.0447,401448
+WAY,Waystar Holding Corp. - Common Stock,NASDAQ,2026-12-04,touch,28.14,27.65,-1.73,0.769,35.4,2.69,-0.0685,-0.0179,1839116
+WLY,"John Wiley & Sons, Inc. Common Stock",NYSE,2026-12-04,touch,47.16,46.62,-1.15,0.752,7.3,1.94,-1.0512,-0.0718,383274
+BMO,Bank Of Montreal Common Stock,NYSE,2026-12-04,touch,160.64,159.3,-0.84,0.747,6.9,1.45,-2.7687,-0.1797,675922
+CON,"Concentra Group Holdings Parent, Inc. Common Stock",NYSE,2026-12-04,touch,44.48,44.05,-0.96,0.723,7.6,1.94,0.9054,-0.0744,1077860
+SPGI,S&P Global Inc. Common Stock,NYSE,2026-12-04,touch,469.16,465.88,-0.7,0.719,7.0,1.47,4.3625,-0.327,1727820
+CLVT,Clarivate Plc Ordinary Shares,NYSE,2026-12-04,touch,2.3,2.25,-2.35,0.716,16.2,5.04,0.0466,-0.009,4004372
