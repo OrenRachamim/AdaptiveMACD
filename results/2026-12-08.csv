@@ -1,0 +1,21 @@
+ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
+AVZO,"Avenzo Therapeutics, Inc. - Common Stock",NASDAQ,2026-12-07,touch,7.55,6.18,-18.12,0.939,8.8,10.33,-2.6259,-0.212,94932
+GSHR,Gesher Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,2026-12-07,touch,10.69,10.67,-0.14,0.924,5.0,0.09,0.0148,-0.0008,76254
+KMRK,K-Tech Solutions Company Limited - Class A Ordinary Shares,NASDAQ,2026-12-07,touch,1.27,1.18,-7.1,0.884,8.8,6.12,-0.047,-0.0038,113708
+NDLS,Noodles & Company - Class A Common Stock,NASDAQ,2026-12-07,touch,6.77,6.39,-5.59,0.867,5.7,5.27,-1.6487,-0.089,53976
+ACI,"Albertsons Companies, Inc. Class A Common Stock",NYSE,2026-12-07,touch,12.71,12.38,-2.56,0.857,10.3,2.55,-0.1597,-0.015,8067960
+AZ,A2Z Cust2Mate Solutions Corp. - Common Shares,NASDAQ,2026-12-07,touch,4.95,4.72,-4.62,0.855,5.1,4.64,-0.2724,-0.0131,463354
+KPLT,"Katapult Holdings, Inc. - Common Stock",NASDAQ,2026-12-07,touch,9.84,9.05,-8.01,0.805,75.3,10.48,0.0096,-0.0293,334044
+SENS,"Senseonics Holdings, Inc. - Common Stock",NASDAQ,2026-12-07,touch,9.5,9.14,-3.81,0.8,63.6,5.14,-0.0085,-0.0033,856214
+BATRA,"Atlanta Braves Holdings, Inc. - Series A Common Stock",NASDAQ,2026-12-07,touch,58.55,57.88,-1.15,0.8,8.6,1.55,0.3585,-0.0337,51654
+WHF,"WhiteHorse Finance, Inc. - Closed End Fund",NASDAQ,2026-12-07,touch,8.36,8.24,-1.4,0.793,10.4,1.96,0.0778,-0.009,96760
+MMS,"Maximus, Inc. Common Stock",NYSE,2026-12-07,touch,64.17,63.13,-1.62,0.787,344.4,2.32,-0.0782,-0.0606,686348
+GASS,"StealthGas, Inc. - common stock",NASDAQ,2026-12-07,touch,7.01,6.9,-1.52,0.783,6.6,2.21,-0.3478,-0.0216,147754
+TOVX,"Theriva Biologics, Inc. Common Stock",NYSE American,2026-12-07,touch,1.9,1.82,-4.3,0.783,6.8,6.29,-0.9197,-0.0586,86572
+RDY,Dr. Reddy's Laboratories Ltd Common Stock,NYSE,2026-12-07,touch,15.6,15.45,-0.96,0.759,6.2,1.56,0.3632,-0.024,2916290
+NVS,Novartis AG Common Stock,NYSE,2026-12-07,touch,157.03,155.68,-0.86,0.75,78.7,1.47,-0.2423,-0.1067,2007552
+BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",NYSE,2026-12-07,touch,8.7,8.57,-1.49,0.745,5.9,2.62,-0.2851,-0.0158,2179538
+FLWS,"1-800-FLOWERS.COM, Inc. - Class A Common Stock",NASDAQ,2026-12-07,touch,1.64,1.6,-2.4,0.716,8.2,5.15,-0.2794,-0.0212,416206
+AVTR,"Avantor, Inc. Common Stock",NYSE,2026-12-07,touch,14.95,14.82,-0.89,0.711,8.6,1.98,-0.2584,-0.0206,8708132
+OMCL,"Omnicell, Inc. - Common Stock",NASDAQ,2026-12-07,touch,34.18,33.79,-1.13,0.701,8.8,2.68,-0.538,-0.0437,579354
+LQDT,"Liquidity Services, Inc. - Common Stock",NASDAQ,2026-12-07,touch,34.31,33.76,-1.59,0.701,9.2,3.76,-2.6734,-0.2258,318216
