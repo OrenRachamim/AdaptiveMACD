@@ -1,0 +1,18 @@
+ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
+FRHC,Freedom Holding Corp. - Common Stock,NASDAQ,2026-12-08,touch,172.6,160.15,-7.22,0.904,12.2,5.25,-3.143,-0.3408,169414
+INTU,Intuit Inc. - Common Stock,NASDAQ,2026-12-08,touch,283.0,271.42,-4.09,0.903,7.1,2.98,-14.0556,-0.9301,3407000
+WDAY,"Workday, Inc. - Class A Common Stock",NASDAQ,2026-12-08,touch,176.4,171.44,-2.81,0.894,5.4,2.22,-5.1541,-0.2664,2264356
+SAP,SAP  SE ADS,NYSE,2026-12-08,touch,209.07,204.45,-2.21,0.89,7.6,1.8,-5.6369,-0.3973,2241500
+ABX,"Abacus Global Management, Inc. Class A Common Stock",NYSE,2026-12-08,touch,6.25,5.91,-5.51,0.89,6.8,4.49,-0.6042,-0.0382,842796
+PSO,"Pearson, Plc Common Stock",NYSE,2026-12-08,touch,17.06,16.85,-1.26,0.849,8.6,1.32,-0.1103,-0.0087,737862
+DOCS,"Doximity, Inc. Class A Common Stock",NYSE,2026-12-08,touch,30.16,29.49,-2.24,0.821,9.5,2.71,-0.5605,-0.0487,2557802
+ABT,Abbott Laboratories Common Stock,NYSE,2026-12-08,touch,107.67,106.19,-1.37,0.814,107.8,1.72,-0.08,-0.0415,8717924
+MSTR,Strategy Inc - Class A Common Stock,NASDAQ,2026-12-08,touch,64.4,61.68,-4.22,0.805,5.6,5.52,-16.0861,-0.8542,23706568
+BHRB,Burke & Herbert Financial Services Corp. - Common Stock,NASDAQ,2026-12-08,touch,68.78,68.25,-0.77,0.783,6.5,1.12,-0.4894,-0.03,136606
+JZ,Jianzhi Education Technology Group Company Limited - American Depositary Shares,NASDAQ,2026-12-08,touch,1.34,1.18,-11.6,0.771,45.9,17.9,-0.0619,-0.0195,8198332
+CARG,"CarGurus, Inc. - Class A Common Stock",NASDAQ,2026-12-08,touch,33.72,33.16,-1.66,0.766,64.2,2.61,0.009,-0.0162,1269132
+APP,Applovin Corporation - Class A Common Stock,NASDAQ,2026-12-08,touch,433.38,418.19,-3.5,0.753,5.5,5.88,22.8076,-1.3204,5305222
+JD,"JD.com, Inc. - American Depositary Shares",NASDAQ,2026-12-08,touch,26.14,25.84,-1.16,0.747,10.3,2.0,-0.2805,-0.0261,9081772
+MLCO,Melco Resorts & Entertainment Limited - American Depositary Shares ,NASDAQ,2026-12-08,touch,4.23,4.17,-1.53,0.725,10.6,3.07,-0.0284,-0.0027,2161466
+VRSK,"Verisk Analytics, Inc. - Common Stock",NASDAQ,2026-12-08,touch,210.9,208.72,-1.03,0.71,14.3,2.3,2.4052,-0.4006,1340558
+ICE,Intercontinental Exchange Inc. Common Stock,NYSE,2026-12-08,touch,181.1,179.89,-0.67,0.703,5.5,1.57,3.1575,-0.1829,3147792
