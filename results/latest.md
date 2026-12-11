@@ -1,31 +1,22 @@
-# Daily MACD touch forecast - 2026-12-10
+# Daily MACD touch forecast - 2026-12-11
 
 Stocks whose daily MACD is below its signal line and is likely (>= 70%) to touch (gap <= 5% of |signal|) or cross it at the next close. Required change = move from the last close to the target price.
 
-**23 stocks**
+**14 stocks**
 
 | Ticker | Name | Close | Target close | Required change | Probability | Gap today |
 |---|---|---:|---:|---:|---:|---:|
-| EVRL | Everli Global Holdings - Class A Common  | 1.16 | 0.23 | -79.78% | 94% | 6.8% |
-| PLAY | Dave & Buster's Entertainment, Inc. - Co | 6.27 | 5.9 | -5.89% | 89% | 7.5% |
-| MNRO | Monro, Inc.  - Common Stock | 6.4 | 6.07 | -5.17% | 87% | 5.9% |
-| HCI | HCI Group, Inc. Common Stock | 187.12 | 184.23 | -1.54% | 85% | 6.1% |
-| PRSU | Pursuit Attractions and Hospitality, Inc | 51.63 | 50.61 | -1.97% | 85% | 14.0% |
-| TDUP | ThredUp Inc. - Class A Common Stock | 1.34 | 1.25 | -6.81% | 84% | 5.7% |
-| CDP | COPT Defense Properties Common Shares of | 31.21 | 30.88 | -1.05% | 82% | 6.9% |
-| OSCR | Oscar Health, Inc. Class A Common Stock | 24.98 | 24.35 | -2.52% | 79% | 5.5% |
-| XXI | Twenty One Capital, Inc. Class A Common  | 3.79 | 3.66 | -3.32% | 79% | 8.3% |
-| PIM | Franklin Master Intermediate Income Trus | 2.98 | 2.96 | -0.62% | 79% | 6.9% |
-| ASH | Ashland Inc. Common Stock | 72.74 | 72.03 | -0.97% | 77% | 11.3% |
-| ELV | Elevance Health, Inc. Common Stock | 387.73 | 382.69 | -1.30% | 77% | 7.2% |
-| CCII | Cohen Circle Acquisition Corp. II - Clas | 10.38 | 10.37 | -0.08% | 75% | 5.1% |
-| WLFC | Willis Lease Finance Corporation - Commo | 41.47 | 40.79 | -1.65% | 74% | 9.9% |
-| SVIA | Silvia, Inc. - Common Stock | 1.7 | 1.64 | -3.43% | 74% | 7.0% |
-| PODD | Insulet Corporation - Common Stock | 137.24 | 135.75 | -1.08% | 72% | 9.6% |
-| UBS | UBS Group AG Registered Ordinary Shares | 44.53 | 44.16 | -0.82% | 71% | 5.9% |
-| GAIN | Gladstone Investment Corporation - Busin | 13.58 | 13.5 | -0.59% | 71% | 6.3% |
-| WIA | Western Asset Inflation-Linked Income Fu | 7.45 | 7.43 | -0.22% | 71% | 8.4% |
-| PMT | PennyMac Mortgage Investment Trust Commo | 7.68 | 7.6 | -1.07% | 71% | 22.3% |
-| VRSK | Verisk Analytics, Inc. - Common Stock | 208.55 | 206.57 | -0.95% | 70% | 5.5% |
-| TTRX | Turn Therapeutics Inc. - Common Stock | 7.13 | 6.98 | -2.07% | 70% | 6.9% |
-| BYRN | Byrna Technologies, Inc. - Common Stock | 2.97 | 2.91 | -2.08% | 70% | 7.4% |
+| CAPR | Capricor Therapeutics, Inc. - Common Sto | 1.95 | 1.37 | -29.78% | 94% | 6.8% |
+| CADL | Candel Therapeutics, Inc. - Common Stock | 2.52 | 1.82 | -27.60% | 94% | 5.4% |
+| MATW | Matthews International Corporation - Cla | 20.68 | 19.01 | -8.07% | 94% | 28.7% |
+| VRA | Vera Bradley, Inc. - Common Stock | 6.11 | 5.66 | -7.39% | 90% | 17.7% |
+| LNZA | LanzaTech Global, Inc. - Common Stock | 1.92 | 1.73 | -9.88% | 89% | 5.2% |
+| RENT | Rent the Runway, Inc. - Class A Common S | 1.75 | 1.62 | -7.48% | 89% | 8.3% |
+| BDN | Brandywine Realty Trust Common Stock | 2.95 | 2.88 | -2.40% | 86% | 10.6% |
+| NRXP | NRX Pharmaceuticals, Inc. - Common Stock | 2.08 | 1.96 | -5.68% | 85% | 8.1% |
+| ONL | Orion Properties Inc. Common Stock | 2.29 | 2.22 | -3.26% | 84% | 5.3% |
+| MRBK | Meridian Corporation - Common Stock | 14.31 | 14.1 | -1.48% | 82% | 5.6% |
+| BBN | BlackRock Taxable Municipal Bond Trust C | 14.32 | 14.24 | -0.57% | 79% | 5.7% |
+| DLB | Dolby Laboratories Common Stock | 55.53 | 54.96 | -1.03% | 77% | 7.0% |
+| CSIQ | Canadian Solar Inc. - Common Shares | 3.74 | 3.6 | -3.79% | 74% | 8.1% |
+| SVIA | Silvia, Inc. - Common Stock | 1.59 | 1.54 | -3.09% | 73% | 5.9% |

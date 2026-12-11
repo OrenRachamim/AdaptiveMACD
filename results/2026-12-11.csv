@@ -1,0 +1,15 @@
+ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
+CAPR,"Capricor Therapeutics, Inc. - Common Stock",NASDAQ,2026-12-10,touch,1.95,1.37,-29.78,0.944,6.8,12.23,-1.5543,-0.0993,5419170
+CADL,"Candel Therapeutics, Inc. - Common Stock",NASDAQ,2026-12-10,touch,2.52,1.82,-27.6,0.944,5.4,9.77,-1.5014,-0.0772,2403684
+MATW,Matthews International Corporation - Class A Common Stock,NASDAQ,2026-12-10,touch,20.68,19.01,-8.07,0.944,28.7,3.76,-0.3626,-0.0809,673976
+VRA,"Vera Bradley, Inc. - Common Stock",NASDAQ,2026-12-10,touch,6.11,5.66,-7.39,0.898,17.7,5.62,-0.234,-0.0353,547452
+LNZA,"LanzaTech Global, Inc. - Common Stock",NASDAQ,2026-12-10,touch,1.92,1.73,-9.88,0.894,5.2,7.81,-0.6576,-0.0324,67184
+RENT,"Rent the Runway, Inc. - Class A Common Stock",NASDAQ,2026-12-10,touch,1.75,1.62,-7.48,0.887,8.3,6.26,-0.1489,-0.0114,891482
+BDN,Brandywine Realty Trust Common Stock,NYSE,2026-12-10,touch,2.95,2.88,-2.4,0.859,10.6,2.36,-0.0241,-0.0023,2384158
+NRXP,"NRX Pharmaceuticals, Inc. - Common Stock",NASDAQ,2026-12-10,touch,2.08,1.96,-5.68,0.851,8.1,5.84,-0.1463,-0.011,1199046
+ONL,Orion Properties Inc. Common Stock,NYSE,2026-12-10,touch,2.29,2.22,-3.26,0.838,5.3,3.63,-0.0474,-0.0024,473490
+MRBK,Meridian Corporation - Common Stock,NASDAQ,2026-12-10,touch,14.31,14.1,-1.48,0.825,5.6,1.75,-0.8033,-0.0428,86724
+BBN,BlackRock Taxable Municipal Bond Trust Common Shares of Beneficial Interest,NYSE,2026-12-10,touch,14.32,14.24,-0.57,0.786,5.7,0.82,-0.0865,-0.0047,348690
+DLB,Dolby Laboratories Common Stock,NYSE,2026-12-10,touch,55.53,54.96,-1.03,0.773,7.0,1.56,-1.5672,-0.1025,925048
+CSIQ,Canadian Solar Inc. - Common Shares,NASDAQ,2026-12-10,touch,3.74,3.6,-3.79,0.736,8.1,7.04,-1.5653,-0.1175,3145872
+SVIA,"Silvia, Inc. - Common Stock",NASDAQ,2026-12-10,touch,1.59,1.54,-3.09,0.727,5.9,6.14,-0.3587,-0.02,1034006

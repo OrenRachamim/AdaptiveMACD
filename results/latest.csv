@@ -1,24 +1,15 @@
 ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
-EVRL,Everli Global Holdings - Class A Common Stock,NASDAQ,2026-12-09,touch,1.16,0.23,-79.78,0.944,6.8,27.97,-2.1967,-0.1395,4970358
-PLAY,"Dave & Buster's Entertainment, Inc. - Common Stock",NASDAQ,2026-12-09,touch,6.27,5.9,-5.89,0.894,7.5,4.63,-0.4286,-0.0299,1691058
-MNRO,"Monro, Inc.  - Common Stock",NASDAQ,2026-12-09,touch,6.4,6.07,-5.17,0.872,5.9,4.74,-1.4165,-0.0786,1234944
-HCI,"HCI Group, Inc. Common Stock",NYSE,2026-12-09,touch,187.12,184.23,-1.54,0.854,6.1,1.56,-2.1674,-0.1248,166648
-PRSU,"Pursuit Attractions and Hospitality, Inc. Common Stock",NYSE,2026-12-09,touch,51.63,50.61,-1.97,0.846,14.0,2.1,-0.9932,-0.1219,278928
-TDUP,ThredUp Inc. - Class A Common Stock,NASDAQ,2026-12-09,touch,1.34,1.25,-6.81,0.84,5.7,7.51,-0.1614,-0.0087,1814028
-CDP,COPT Defense Properties Common Shares of Beneficial Interest,NYSE,2026-12-09,touch,31.21,30.88,-1.05,0.825,6.9,1.25,-0.6074,-0.0394,978698
-OSCR,"Oscar Health, Inc. Class A Common Stock",NYSE,2026-12-09,touch,24.98,24.35,-2.52,0.794,5.5,3.51,-1.6286,-0.0852,5130214
-XXI,"Twenty One Capital, Inc. Class A Common Stock",NYSE,2026-12-09,touch,3.79,3.66,-3.32,0.792,8.3,4.66,-0.4614,-0.0353,1547232
-PIM,Franklin Master Intermediate Income Trust Shares of Beneficial Interest,NYSE,2026-12-09,touch,2.98,2.96,-0.62,0.788,6.9,0.89,-0.0165,-0.0011,86722
-ASH,Ashland Inc. Common Stock,NYSE,2026-12-09,touch,72.74,72.03,-0.97,0.774,11.3,1.47,-0.4436,-0.0451,932096
-ELV,"Elevance Health, Inc. Common Stock",NYSE,2026-12-09,touch,387.73,382.69,-1.3,0.769,7.2,2.02,-9.177,-0.6203,1434752
-CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,2026-12-09,touch,10.38,10.37,-0.08,0.753,5.1,0.14,0.0067,-0.0004,126254
-WLFC,Willis Lease Finance Corporation - Common Stock,NASDAQ,2026-12-09,touch,41.47,40.79,-1.65,0.744,9.9,2.92,-0.9292,-0.0836,220782
-SVIA,"Silvia, Inc. - Common Stock",NASDAQ,2026-12-09,touch,1.7,1.64,-3.43,0.742,7.0,6.13,-0.357,-0.0233,1053634
-PODD,Insulet Corporation - Common Stock,NASDAQ,2026-12-09,touch,137.24,135.75,-1.08,0.715,9.6,2.34,-2.7155,-0.2381,1541414
-UBS,UBS Group AG Registered Ordinary Shares,NYSE,2026-12-09,touch,44.53,44.16,-0.82,0.714,5.9,1.78,-0.8947,-0.0499,1860454
-GAIN,Gladstone Investment Corporation - Business Development Company,NASDAQ,2026-12-09,touch,13.58,13.5,-0.59,0.714,6.3,1.28,-0.3515,-0.0209,153164
-WIA,Western Asset Inflation-Linked Income Fund,NYSE,2026-12-09,touch,7.45,7.43,-0.22,0.707,8.4,0.5,-0.0557,-0.0043,57834
-PMT,PennyMac Mortgage Investment Trust Common Shares of Beneficial Interest,NYSE,2026-12-09,touch,7.68,7.6,-1.07,0.706,22.3,2.44,-0.0223,-0.0041,2803782
-VRSK,"Verisk Analytics, Inc. - Common Stock",NASDAQ,2026-12-09,touch,208.55,206.57,-0.95,0.701,5.5,2.25,2.617,-0.151,1338904
-TTRX,Turn Therapeutics Inc. - Common Stock,NASDAQ,2026-12-09,touch,7.13,6.98,-2.07,0.701,6.9,4.89,-0.7989,-0.0513,100056
-BYRN,"Byrna Technologies, Inc. - Common Stock",NASDAQ,2026-12-09,touch,2.97,2.91,-2.08,0.7,7.4,4.94,-0.294,-0.0203,411884
+CAPR,"Capricor Therapeutics, Inc. - Common Stock",NASDAQ,2026-12-10,touch,1.95,1.37,-29.78,0.944,6.8,12.23,-1.5543,-0.0993,5419170
+CADL,"Candel Therapeutics, Inc. - Common Stock",NASDAQ,2026-12-10,touch,2.52,1.82,-27.6,0.944,5.4,9.77,-1.5014,-0.0772,2403684
+MATW,Matthews International Corporation - Class A Common Stock,NASDAQ,2026-12-10,touch,20.68,19.01,-8.07,0.944,28.7,3.76,-0.3626,-0.0809,673976
+VRA,"Vera Bradley, Inc. - Common Stock",NASDAQ,2026-12-10,touch,6.11,5.66,-7.39,0.898,17.7,5.62,-0.234,-0.0353,547452
+LNZA,"LanzaTech Global, Inc. - Common Stock",NASDAQ,2026-12-10,touch,1.92,1.73,-9.88,0.894,5.2,7.81,-0.6576,-0.0324,67184
+RENT,"Rent the Runway, Inc. - Class A Common Stock",NASDAQ,2026-12-10,touch,1.75,1.62,-7.48,0.887,8.3,6.26,-0.1489,-0.0114,891482
+BDN,Brandywine Realty Trust Common Stock,NYSE,2026-12-10,touch,2.95,2.88,-2.4,0.859,10.6,2.36,-0.0241,-0.0023,2384158
+NRXP,"NRX Pharmaceuticals, Inc. - Common Stock",NASDAQ,2026-12-10,touch,2.08,1.96,-5.68,0.851,8.1,5.84,-0.1463,-0.011,1199046
+ONL,Orion Properties Inc. Common Stock,NYSE,2026-12-10,touch,2.29,2.22,-3.26,0.838,5.3,3.63,-0.0474,-0.0024,473490
+MRBK,Meridian Corporation - Common Stock,NASDAQ,2026-12-10,touch,14.31,14.1,-1.48,0.825,5.6,1.75,-0.8033,-0.0428,86724
+BBN,BlackRock Taxable Municipal Bond Trust Common Shares of Beneficial Interest,NYSE,2026-12-10,touch,14.32,14.24,-0.57,0.786,5.7,0.82,-0.0865,-0.0047,348690
+DLB,Dolby Laboratories Common Stock,NYSE,2026-12-10,touch,55.53,54.96,-1.03,0.773,7.0,1.56,-1.5672,-0.1025,925048
+CSIQ,Canadian Solar Inc. - Common Shares,NASDAQ,2026-12-10,touch,3.74,3.6,-3.79,0.736,8.1,7.04,-1.5653,-0.1175,3145872
+SVIA,"Silvia, Inc. - Common Stock",NASDAQ,2026-12-10,touch,1.59,1.54,-3.09,0.727,5.9,6.14,-0.3587,-0.02,1034006
