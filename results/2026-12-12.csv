@@ -1,0 +1,27 @@
+ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
+ICG,Intchains Group Limited - American Depositary Shares,NASDAQ,2026-12-11,touch,1.2,1.09,-9.49,0.932,12.4,5.66,-0.0709,-0.0078,234942
+AAL,"American Airlines Group, Inc. - Common Stock",NASDAQ,2026-12-11,touch,12.92,12.24,-5.23,0.927,10.3,3.22,-0.2071,-0.0194,62447310
+GSBD,"Goldman Sachs BDC, Inc. Common Stock",NYSE,2026-12-11,touch,7.22,7.04,-2.44,0.926,7.3,1.51,-0.3803,-0.0258,1005218
+SAH,"Sonic Automotive, Inc. Common Stock",NYSE,2026-12-11,touch,57.72,55.67,-3.55,0.895,5.3,2.76,-1.5323,-0.0767,259890
+EBF,"Ennis, Inc. Common Stock",NYSE,2026-12-11,touch,18.82,18.54,-1.5,0.894,5.0,1.18,-0.6568,-0.0314,171966
+NTHI,"NeOnc Technologies Holdings, Inc. - Common Stock",NASDAQ,2026-12-11,touch,3.29,2.97,-9.76,0.871,19.3,8.99,-0.2296,-0.0371,533424
+JKS,Jinko Holdings Limited American Depositary Shares (each representing 4 Ordinary Shares),NYSE,2026-12-11,touch,6.87,6.58,-4.29,0.862,5.4,4.14,-0.5896,-0.0304,817114
+EVF,Eaton Vance Senior Income Trust Common Stock,NYSE,2026-12-11,touch,4.81,4.79,-0.46,0.859,6.7,0.45,-0.0122,-0.0008,81416
+ULCC,"Frontier Group Holdings, Inc. - Common Stock",NASDAQ,2026-12-11,touch,9.17,8.65,-5.71,0.849,5.7,5.95,0.4015,-0.0244,3875516
+IQI,Invesco Quality Municipal Income Trust Common Stock,NYSE,2026-12-11,touch,8.53,8.41,-1.43,0.845,5.4,1.53,-0.129,-0.0067,312734
+NNY,Nuveen New York Municipal Income Fund Common Stock,NYSE,2026-12-11,touch,7.64,7.58,-0.74,0.831,8.2,0.85,-0.0641,-0.0049,100568
+LAD,"Lithia Motors, Inc. Common Stock",NYSE,2026-12-11,touch,293.69,287.29,-2.18,0.81,7.3,2.79,-3.4645,-0.2371,302992
+CDRE,"Cadre Holdings, Inc. Common Stock",NYSE,2026-12-11,touch,32.97,32.36,-1.85,0.798,5.1,2.51,0.4666,-0.025,501272
+WIW,Western Asset Inflation-Linked Opportunities & Income Fund,NYSE,2026-12-11,touch,7.77,7.74,-0.36,0.758,6.8,0.59,-0.0519,-0.0033,368106
+ORCL,Oracle Corporation Common Stock,NYSE,2026-12-11,touch,97.18,94.68,-2.57,0.751,5.3,4.37,-7.1483,-0.362,35040104
+SCM,Stellus Capital Investment Corporation Common Stock,NYSE,2026-12-11,touch,5.83,5.77,-1.01,0.75,6.1,1.73,-0.2782,-0.0161,204678
+DAL,"Delta Air Lines, Inc. Common Stock",NYSE,2026-12-11,touch,85.58,84.29,-1.51,0.744,68.0,2.66,-0.4082,-0.1652,6257444
+YHGJ,Yunhong Green CTI Ltd. - Common Stock,NASDAQ,2026-12-11,touch,3.53,3.42,-3.25,0.741,6.8,5.86,0.0758,-0.0056,63102
+GBAB,Guggenheim Taxable Municipal Bond & Investment Grade Debt Trust Common Shares of Beneficial Interest,NYSE,2026-12-11,touch,12.47,12.41,-0.49,0.732,10.0,0.94,-0.0782,-0.0071,192128
+NDMO,Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficial Interest,NYSE,2026-12-11,touch,8.67,8.62,-0.58,0.729,7.1,1.14,-0.1044,-0.0069,370478
+CYH,"Community Health Systems, Inc. Common Stock",NYSE,2026-12-11,touch,1.26,1.22,-2.9,0.728,8.0,5.7,-0.2939,-0.0218,2145162
+DAN,Dana Incorporated Common Stock ,NYSE,2026-12-11,touch,20.12,19.78,-1.67,0.728,7.7,3.27,-1.3484,-0.0965,1753004
+CTRN,"Citi Trends, Inc. - Common Stock",NASDAQ,2026-12-11,touch,36.51,35.65,-2.36,0.728,7.3,4.64,-2.9857,-0.2023,236288
+CINT,CI&T Inc Class A Common Shares,NYSE,2026-12-11,touch,2.85,2.8,-1.69,0.722,11.8,3.47,-0.0767,-0.0081,60060
+NXP,Nuveen Select Tax Free Income Portfolio Common Stock,NYSE,2026-12-11,touch,12.92,12.86,-0.44,0.717,8.1,0.93,-0.1004,-0.0076,386596
+CRDO,Credo Technology Group Holding Ltd - Ordinary Shares,NASDAQ,2026-12-11,touch,88.39,85.52,-3.25,0.71,5.0,7.25,-14.558,-0.6947,8826414
