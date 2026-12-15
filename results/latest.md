@@ -1,34 +1,33 @@
-# Daily MACD touch forecast - 2026-12-12
+# Daily MACD touch forecast - 2026-12-15
 
 Stocks whose daily MACD is below its signal line and is likely (>= 70%) to touch (gap <= 5% of |signal|) or cross it at the next close. Required change = move from the last close to the target price.
 
-**26 stocks**
+**25 stocks**
 
 | Ticker | Name | Close | Target close | Required change | Probability | Gap today |
 |---|---|---:|---:|---:|---:|---:|
-| ICG | Intchains Group Limited - American Depos | 1.2 | 1.09 | -9.49% | 93% | 12.4% |
-| AAL | American Airlines Group, Inc. - Common S | 12.92 | 12.24 | -5.23% | 93% | 10.3% |
-| GSBD | Goldman Sachs BDC, Inc. Common Stock | 7.22 | 7.04 | -2.44% | 93% | 7.3% |
-| SAH | Sonic Automotive, Inc. Common Stock | 57.72 | 55.67 | -3.55% | 90% | 5.3% |
-| EBF | Ennis, Inc. Common Stock | 18.82 | 18.54 | -1.50% | 89% | 5.0% |
-| NTHI | NeOnc Technologies Holdings, Inc. - Comm | 3.29 | 2.97 | -9.76% | 87% | 19.3% |
-| JKS | Jinko Holdings Limited American Deposita | 6.87 | 6.58 | -4.29% | 86% | 5.4% |
-| EVF | Eaton Vance Senior Income Trust Common S | 4.81 | 4.79 | -0.46% | 86% | 6.7% |
-| ULCC | Frontier Group Holdings, Inc. - Common S | 9.17 | 8.65 | -5.71% | 85% | 5.7% |
-| IQI | Invesco Quality Municipal Income Trust C | 8.53 | 8.41 | -1.43% | 84% | 5.4% |
-| NNY | Nuveen New York Municipal Income Fund Co | 7.64 | 7.58 | -0.74% | 83% | 8.2% |
-| LAD | Lithia Motors, Inc. Common Stock | 293.69 | 287.29 | -2.18% | 81% | 7.3% |
-| CDRE | Cadre Holdings, Inc. Common Stock | 32.97 | 32.36 | -1.85% | 80% | 5.1% |
-| WIW | Western Asset Inflation-Linked Opportuni | 7.77 | 7.74 | -0.36% | 76% | 6.8% |
-| ORCL | Oracle Corporation Common Stock | 97.18 | 94.68 | -2.57% | 75% | 5.3% |
-| SCM | Stellus Capital Investment Corporation C | 5.83 | 5.77 | -1.01% | 75% | 6.1% |
-| DAL | Delta Air Lines, Inc. Common Stock | 85.58 | 84.29 | -1.51% | 74% | 68.0% |
-| YHGJ | Yunhong Green CTI Ltd. - Common Stock | 3.53 | 3.42 | -3.25% | 74% | 6.8% |
-| GBAB | Guggenheim Taxable Municipal Bond & Inve | 12.47 | 12.41 | -0.49% | 73% | 10.0% |
-| NDMO | Nuveen Dynamic Municipal Opportunities F | 8.67 | 8.62 | -0.58% | 73% | 7.1% |
-| CYH | Community Health Systems, Inc. Common St | 1.26 | 1.22 | -2.90% | 73% | 8.0% |
-| DAN | Dana Incorporated Common Stock  | 20.12 | 19.78 | -1.67% | 73% | 7.7% |
-| CTRN | Citi Trends, Inc. - Common Stock | 36.51 | 35.65 | -2.36% | 73% | 7.3% |
-| CINT | CI&T Inc Class A Common Shares | 2.85 | 2.8 | -1.69% | 72% | 11.8% |
-| NXP | Nuveen Select Tax Free Income Portfolio  | 12.92 | 12.86 | -0.44% | 72% | 8.1% |
-| CRDO | Credo Technology Group Holding Ltd - Ord | 88.39 | 85.52 | -3.25% | 71% | 5.0% |
+| CENT | Central Garden & Pet Company - Common St | 35.64 | 33.99 | -4.64% | 94% | 5.6% |
+| ASST | Strive, Inc. - Class A Common Stock | 8.28 | 7.67 | -7.42% | 88% | 6.2% |
+| MDB | MongoDB, Inc. - Class A Common Stock | 265.17 | 251.83 | -5.03% | 86% | 5.6% |
+| WST | West Pharmaceutical Services, Inc. Commo | 369.01 | 363.47 | -1.50% | 84% | 7.4% |
+| EQIX | Equinix, Inc. - Common Stock | 1013.5 | 994.73 | -1.85% | 84% | 7.3% |
+| URBN | Urban Outfitters, Inc. - Common Stock | 70.59 | 68.99 | -2.27% | 82% | 6.1% |
+| YMAT | J-Star Holding Co., Ltd. - Class A Ordin | 1.85 | 1.53 | -17.14% | 81% | 6.3% |
+| DLY | DoubleLine Yield Opportunities Fund Comm | 12.66 | 12.59 | -0.59% | 80% | 5.4% |
+| GLPI | Gaming and Leisure Properties, Inc. - Co | 37.1 | 36.77 | -0.88% | 78% | 5.8% |
+| PBAM | Private Bancorp of America, Inc. - Commo | 75.9 | 75.3 | -0.80% | 78% | 5.5% |
+| VLGEA | Village Super Market, Inc. - Class A Com | 33.59 | 33.02 | -1.69% | 76% | 7.5% |
+| OMCL | Omnicell, Inc. - Common Stock | 33.4 | 32.81 | -1.75% | 76% | 5.6% |
+| GEV | GE Vernova Inc. Common Stock | 724.41 | 707.24 | -2.37% | 75% | 6.2% |
+| PCG | Pacific Gas & Electric Co. Common Stock | 14.73 | 14.59 | -0.96% | 74% | 9.8% |
+| UHS | Universal Health Services, Inc. Common S | 181.23 | 178.74 | -1.37% | 74% | 10.8% |
+| ERC | Allspring Multi-Sector Income Fund Commo | 8.08 | 8.04 | -0.39% | 74% | 6.3% |
+| UWMC | UWM Holdings Corporation Class A Common  | 1.08 | 1.04 | -2.91% | 72% | 6.0% |
+| SBI | Western Asset Intermediate Muni Fund Inc | 6.94 | 6.91 | -0.40% | 72% | 6.6% |
+| DLR | Digital Realty Trust, Inc. Common Stock | 165.96 | 164.29 | -1.01% | 72% | 8.7% |
+| HTCO | High-Trend International Group - Class A | 1.17 | 1.12 | -4.95% | 71% | 5.1% |
+| GAIN | Gladstone Investment Corporation - Busin | 13.26 | 13.18 | -0.58% | 71% | 5.2% |
+| GLAD | Gladstone Capital Corporation - Closed E | 17.59 | 17.47 | -0.67% | 71% | 6.2% |
+| FGC | FG Communities Holdings Inc. - Common St | 5.64 | 5.46 | -3.27% | 71% | 7.4% |
+| FTFT | Future FinTech Group Inc. - Common Stock | 3.46 | 3.3 | -4.53% | 70% | 49.6% |
+| ARE | Alexandria Real Estate Equities, Inc. Co | 39.4 | 38.93 | -1.18% | 70% | 10.9% |
