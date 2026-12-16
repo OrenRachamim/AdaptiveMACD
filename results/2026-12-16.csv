@@ -1,0 +1,35 @@
+ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
+NKLR,Terra Innovatum Global N.V. - Ordinary shares,NASDAQ,2026-12-14,touch,1.44,1.19,-17.02,0.944,5.9,7.59,-0.3015,-0.0167,476068
+OSG,"Octave Specialty Group, Inc. Common Stock",NYSE,2026-12-14,touch,4.65,4.36,-6.31,0.944,6.7,3.47,-0.1295,-0.0081,454918
+BCPC,Balchem Corporation - Common Stock,NASDAQ,2026-12-14,touch,165.87,161.53,-2.62,0.944,5.5,1.45,-2.2737,-0.1176,273772
+EUDA,Euda Health Holdings Limited - Class A Ordinary Shares,NASDAQ,2026-12-14,touch,2.02,0.94,-53.28,0.944,6.4,11.07,-3.3255,-0.2009,61106
+CENTA,Central Garden & Pet Company - Class A Common Stock Nonvoting,NASDAQ,2026-12-14,touch,31.91,30.88,-3.23,0.914,7.1,2.17,-1.8572,-0.1236,472332
+LI,Li Auto Inc. - American Depositary Shares,NASDAQ,2026-12-14,touch,11.94,11.38,-4.73,0.91,14.7,3.27,-0.0734,-0.0094,3347714
+PRM,Perimeter Group Inc. Common Stock,NYSE,2026-12-14,touch,31.5,30.04,-4.62,0.904,26.3,3.36,0.1284,-0.0458,1370406
+OXM,"Oxford Industries, Inc. Common Stock",NYSE,2026-12-14,touch,24.1,22.99,-4.62,0.898,6.5,3.51,-1.2001,-0.0734,695550
+NCA,Nuveen California Municipal Income Fund Common Stock,NYSE,2026-12-14,touch,8.02,7.91,-1.37,0.898,5.6,1.05,-0.1096,-0.0058,203916
+MNSO,"MINISO Group Holding Limited American Depositary Shares, each representing four Ordinary Shares",NYSE,2026-12-14,touch,10.33,9.91,-4.03,0.897,9.7,3.09,-0.1475,-0.0131,1228470
+PFLT,PennantPark Floating Rate Capital Ltd. Common Stock,NYSE,2026-12-14,touch,6.41,6.28,-2.07,0.889,6.0,1.7,-0.0874,-0.005,925344
+MFM,Aberdeen Municipal Income Fund Common Shares of Beneficial Interest,NYSE,2026-12-14,touch,4.99,4.92,-1.33,0.873,6.5,1.21,-0.0401,-0.0025,530774
+BHK,Blackrock Core Bond Trust,NYSE,2026-12-14,touch,8.22,8.13,-1.05,0.871,6.7,0.97,-0.0702,-0.0044,392936
+IMKTA,"Ingles Markets, Incorporated - Class A Common Stock",NASDAQ,2026-12-14,touch,70.18,68.68,-2.13,0.863,6.4,2.05,-3.7366,-0.2248,114014
+INSE,"Inspired Entertainment, Inc. - Common Stock",NASDAQ,2026-12-14,touch,3.53,3.33,-5.56,0.845,5.4,5.93,-0.1264,-0.0065,566000
+AMBA,"Ambarella, Inc. - Ordinary Shares",NASDAQ,2026-12-14,touch,29.8,28.36,-4.85,0.839,6.3,5.37,-7.5373,-0.4488,1933026
+PBAM,"Private Bancorp of America, Inc. - Common Stock",NASDAQ,2026-12-14,touch,76.91,76.09,-1.06,0.838,7.6,1.19,-2.1594,-0.1525,94970
+EHI,Western Asset Global High Income Fund Inc Common Stock,NYSE,2026-12-14,touch,5.05,5.01,-0.82,0.824,5.2,0.98,-0.0714,-0.0035,154540
+EFT,Eaton Vance Floating Rate Income Trust Common Shares of Beneficial Interest,NYSE,2026-12-14,touch,10.33,10.26,-0.64,0.818,6.6,0.79,-0.0749,-0.0046,125318
+SHOE,"Shoe Station Group, Inc. - Common Stock",NASDAQ,2026-12-14,touch,10.5,10.15,-3.35,0.817,9.7,4.13,-1.0445,-0.0922,902692
+FINS,Angel Oak Financial Strategies Income Term Trust Common Shares of Beneficial Interest,NYSE,2026-12-14,touch,11.3,11.23,-0.59,0.809,6.0,0.75,-0.1452,-0.0083,84552
+ICG,Intchains Group Limited - American Depositary Shares,NASDAQ,2026-12-14,touch,1.08,1.03,-4.48,0.807,5.5,5.81,-0.0675,-0.0035,235114
+GDOT,"Green Dot Corporation Class A Common Stock, $0.001 par value",NYSE,2026-12-14,touch,10.22,10.1,-1.21,0.761,5.7,1.95,-0.4434,-0.0238,398970
+SLRC,SLR Investment Corp. - Closed End Fund,NASDAQ,2026-12-14,touch,10.61,10.52,-0.82,0.76,7.9,1.33,-0.2485,-0.0181,436814
+GAIN,Gladstone Investment Corporation - Business Development Company,NASDAQ,2026-12-14,touch,13.37,13.27,-0.77,0.754,5.8,1.28,-0.3706,-0.0204,152050
+RNW,ReNew Energy Global plc - Class A Shares,NASDAQ,2026-12-14,touch,6.95,6.94,-0.18,0.753,23.1,0.3,0.0045,-0.0013,1455528
+DMO,Western Asset Mortgage Opportunity Fund Inc. Common Stock,NYSE,2026-12-14,touch,9.14,9.09,-0.54,0.747,5.2,0.93,-0.1114,-0.0055,71946
+GRAB,Grab Holdings Limited - Class A Ordinary Shares,NASDAQ,2026-12-14,touch,2.8,2.75,-1.69,0.742,6.7,3.03,-0.0751,-0.0047,75273330
+SVV,"Savers Value Village, Inc. Common Stock",NYSE,2026-12-14,touch,9.85,9.66,-1.97,0.742,36.4,3.52,-0.0477,-0.0127,1676856
+CTRI,"Centuri Holdings, Inc. Common Stock",NYSE,2026-12-14,touch,22.47,21.95,-2.29,0.74,79.3,4.15,0.0136,-0.0521,2682432
+BPRE,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,NYSE,2026-12-14,touch,11.5,11.41,-0.81,0.74,7.8,1.46,-0.2063,-0.015,887572
+HTCO,High-Trend International Group - Class A Ordinary Shares,NASDAQ,2026-12-14,touch,1.17,1.12,-4.95,0.713,5.1,10.79,-0.0909,-0.0044,250430
+AMR,"Alpha Metallurgical Resources, Inc. Common Stock",NYSE,2026-12-14,touch,132.7,130.73,-1.48,0.707,5.3,3.38,-5.8483,-0.2925,238944
+KREF,KKR Real Estate Finance Trust Inc. Common Stock,NYSE,2026-12-14,touch,4.97,4.9,-1.44,0.705,8.8,3.31,-0.2009,-0.0163,880088
