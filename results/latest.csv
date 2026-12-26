@@ -8,7 +8,7 @@ HTH,Hilltop Holdings Inc.,NYSE,2026-12-24,touch,31.26,30.44,-2.62,0.944,5.9,1.24
 MPB,Mid Penn Bancorp - Common Stock,NASDAQ,2026-12-24,touch,29.6,28.66,-3.19,0.944,5.2,1.35,-1.3091,-0.0642,178874
 NIC,Nicolet Bankshares Inc. Common Stock,NYSE,2026-12-24,touch,144.86,139.57,-3.65,0.944,5.2,1.29,-6.644,-0.3254,162254
 FMBH,"First Mid Bancshares, Inc. - Common Stock",NASDAQ,2026-12-24,touch,42.67,41.31,-3.19,0.944,5.1,1.19,-1.8605,-0.0911,136076
-MBWM,Mercantile Bank Corporation - Common Stock,NASDAQ,2026-12-24,touch,52.13,50.99,-2.19,0.944,6.4,1.14,-2.0043,-0.1213,133833
+MBWM,Mercantile Bank Corporation - Common Stock,NASDAQ,2026-12-24,touch,52.13,50.99,-2.19,0.944,6.4,1.14,-2.0043,-0.1213,133834
 FCBC,"First Community Bankshares, Inc. - Common Stock",NASDAQ,2026-12-24,touch,37.09,35.98,-2.99,0.944,5.6,1.17,-2.1443,-0.1133,112492
 TMP,Tompkins Financial Corporation Common Stock,NYSE American,2026-12-24,touch,85.2,83.4,-2.11,0.944,6.2,1.16,-3.3526,-0.1947,99360
 BCML,BayCom Corp - Common Stock,NASDAQ,2026-12-24,touch,27.08,26.38,-2.58,0.944,6.2,1.25,-0.9803,-0.0573,82756
@@ -18,7 +18,7 @@ PPL,PPL Corporation Common Stock,NYSE,2026-12-24,touch,33.46,32.85,-1.82,0.934,6
 GSBC,"Great Southern Bancorp, Inc. - Common Stock",NASDAQ,2026-12-24,touch,68.2,66.87,-1.96,0.933,6.5,1.16,-2.8525,-0.1736,77976
 ATO,Atmos Energy Corporation Common Stock,NYSE,2026-12-24,touch,166.95,163.91,-1.82,0.932,5.4,1.09,-1.7399,-0.089,1168880
 HRL,Hormel Foods Corporation Common Stock,NYSE,2026-12-24,touch,18.73,18.0,-3.92,0.929,5.3,2.39,-0.8652,-0.0438,6104074
-ORRF,"Orrstown Financial Services, Inc. - Common Stock",NASDAQ,2026-12-24,touch,36.75,35.97,-2.13,0.926,6.2,1.32,-1.5194,-0.0882,108361
+ORRF,"Orrstown Financial Services, Inc. - Common Stock",NASDAQ,2026-12-24,touch,36.75,35.97,-2.13,0.926,6.2,1.32,-1.5194,-0.0882,108362
 FMAO,"Farmers & Merchants Bancorp, Inc. - Common Stock",NASDAQ,2026-12-24,touch,31.14,30.48,-2.13,0.926,5.8,1.32,-1.2023,-0.0654,59850
 EBC,"Eastern Bankshares, Inc. - Common Stock",NASDAQ,2026-12-24,touch,18.6,18.18,-2.28,0.925,7.1,1.43,-0.9252,-0.0611,2628044
 CARE,"Carter Bankshares, Inc. - Common Stock",NASDAQ,2026-12-24,touch,25.68,25.21,-1.82,0.925,5.3,1.14,-0.8737,-0.0443,212370
@@ -31,7 +31,7 @@ FRAF,Franklin Financial Services Corporation - Common Stock,NASDAQ,2026-12-24,to
 POR,Portland General Electric Co Common Stock,NYSE,2026-12-24,touch,45.23,44.59,-1.41,0.902,6.5,1.04,-0.3011,-0.0185,2108400
 TSCO,Tractor Supply Company - Common Stock,NASDAQ,2026-12-24,touch,36.53,35.34,-3.27,0.9,8.2,2.46,-0.335,-0.0254,11512646
 HBNC,"Horizon Bancorp, Inc. - Common Stock",NASDAQ,2026-12-24,touch,17.66,17.33,-1.88,0.9,7.3,1.4,-0.7086,-0.0482,536210
-PMO,Franklin Municipal Opportunities Trust Shares of Beneficial Interest,NYSE,2026-12-24,touch,9.61,9.47,-1.49,0.897,5.8,1.15,-0.1159,-0.0063,107263
+PMO,Franklin Municipal Opportunities Trust Shares of Beneficial Interest,NYSE,2026-12-24,touch,9.61,9.47,-1.49,0.897,5.8,1.15,-0.1159,-0.0063,107264
 CFFN,"Capitol Federal Financial, Inc. - Common Stock",NASDAQ,2026-12-24,touch,7.0,6.88,-1.78,0.895,7.0,1.38,-0.3236,-0.0211,1145276
 RNST,Renasant Corporation Common Stock,NYSE,2026-12-24,touch,33.41,32.79,-1.86,0.895,7.7,1.45,-1.6849,-0.1199,806802
 CASH,"Pathward Financial, Inc. - Common Stock",NASDAQ,2026-12-24,touch,64.39,63.11,-1.99,0.894,6.2,1.57,-2.4177,-0.1401,244792
@@ -50,9 +50,9 @@ IVT,InvenTrust Properties Corp. Common Stock,NYSE,2026-12-24,touch,30.75,30.34,-
 CAG,"ConAgra Brands, Inc. Common Stock",NYSE,2026-12-24,touch,13.53,13.17,-2.69,0.882,9.7,2.34,-0.4299,-0.0381,12485554
 ANIX,"Anixa Biosciences, Inc. - Common Stock",NASDAQ,2026-12-24,touch,2.09,1.98,-5.08,0.88,6.6,4.47,-0.1864,-0.0116,198090
 SON,Sonoco Products Company Common Stock,NYSE,2026-12-24,touch,45.02,44.21,-1.81,0.876,8.7,1.63,-1.1653,-0.093,1182490
-RMMZ,"RiverNorth Managed Duration Municipal Income Fund II, Inc. Common Stock",NYSE,2026-12-24,touch,12.13,11.98,-1.25,0.875,5.6,1.13,-0.3177,-0.0168,58983
-RMT,"Royce Micro-Cap Trust, Inc. Common Stock",NYSE,2026-12-24,touch,10.92,10.62,-2.71,0.873,6.2,2.47,-0.501,-0.0293,114745
-RVT,"Royce Small-Cap Trust, Inc. Common Stock",NYSE,2026-12-24,touch,15.41,15.1,-1.98,0.871,7.3,1.82,-0.4081,-0.0279,281951
+RMMZ,"RiverNorth Managed Duration Municipal Income Fund II, Inc. Common Stock",NYSE,2026-12-24,touch,12.13,11.98,-1.25,0.875,5.6,1.13,-0.3177,-0.0168,58984
+RMT,"Royce Micro-Cap Trust, Inc. Common Stock",NYSE,2026-12-24,touch,10.92,10.62,-2.71,0.873,6.2,2.47,-0.501,-0.0293,114746
+RVT,"Royce Small-Cap Trust, Inc. Common Stock",NYSE,2026-12-24,touch,15.41,15.1,-1.98,0.871,7.3,1.82,-0.4081,-0.0279,281952
 ASAN,"Asana, Inc. Class A Common Stock",NYSE,2026-12-24,touch,7.43,7.14,-3.86,0.866,5.1,3.66,-0.6096,-0.0296,4647256
 PML,Pimco Municipal Income Fund II Common Shares of Beneficial Interest,NYSE,2026-12-24,touch,6.44,6.37,-1.04,0.865,5.6,0.99,-0.0857,-0.0045,931464
 MUJ,"Blackrock MuniHoldings New Jersey Quality Fund, Inc. Common Stock",NYSE,2026-12-24,touch,10.2,10.09,-1.08,0.864,5.1,1.03,-0.235,-0.0114,281298
@@ -61,7 +61,7 @@ WRB,W.R. Berkley Corporation Common Stock,NYSE,2026-12-24,touch,74.86,73.89,-1.2
 GXO,"GXO Logistics, Inc. Common Stock ",NYSE,2026-12-24,touch,58.55,57.28,-2.17,0.854,5.2,2.2,0.721,-0.0399,1338394
 CX,"Cemex, S.A.B. de C.V. Sponsored ADR",NYSE,2026-12-24,touch,9.15,8.94,-2.28,0.853,5.6,2.32,-0.2951,-0.0157,7736160
 APAM,Artisan Partners Asset Management Inc. Class A Common Stock,NYSE,2026-12-24,touch,31.74,30.94,-2.51,0.853,7.0,2.56,-1.2301,-0.0809,1051886
-OPP,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. Common Stock",NYSE,2026-12-24,touch,6.72,6.67,-0.76,0.852,6.4,0.78,-0.0599,-0.0036,121545
+OPP,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. Common Stock",NYSE,2026-12-24,touch,6.72,6.67,-0.76,0.852,6.4,0.78,-0.0599,-0.0036,121546
 CCNE,CNB Financial Corporation - Common Stock,NASDAQ,2026-12-24,touch,28.81,28.49,-1.1,0.846,7.8,1.17,-1.451,-0.1054,162230
 KRNY,Kearny Financial - Common Stock,NASDAQ,2026-12-24,touch,7.55,7.47,-1.12,0.844,7.8,1.21,-0.3698,-0.0269,522402
 SWX,"Southwest Gas Holdings, Inc. Common Stock (DE)",NYSE,2026-12-24,touch,82.61,81.66,-1.15,0.842,8.4,1.24,-2.1152,-0.1642,676326
@@ -72,7 +72,7 @@ WLK,Westlake Corporation Common Stock,NYSE,2026-12-24,touch,56.43,55.29,-2.03,0.
 CBU,"Community Financial System, Inc. Common Stock",NYSE,2026-12-24,touch,53.61,52.99,-1.15,0.839,8.8,1.27,-2.4618,-0.1993,284100
 PLAB,"Photronics, Inc. - Common Stock",NASDAQ,2026-12-24,touch,19.02,18.24,-4.09,0.835,5.9,4.63,-2.0677,-0.1153,1303668
 LUV,Southwest Airlines Company Common Stock,NYSE,2026-12-24,touch,43.65,42.62,-2.35,0.834,11.4,2.68,-0.6369,-0.065,5612118
-NVG,Nuveen AMT-Free Municipal Credit Income Fund ,NYSE,2026-12-24,touch,10.08,9.97,-1.13,0.833,5.7,1.29,-0.2131,-0.0115,1583677
+NVG,Nuveen AMT-Free Municipal Credit Income Fund ,NYSE,2026-12-24,touch,10.08,9.97,-1.13,0.833,5.7,1.29,-0.2131,-0.0115,1583678
 SO,Southern Company (The) Common Stock,NYSE,2026-12-24,touch,94.38,93.53,-0.9,0.823,89.4,1.07,-0.1016,-0.048,7118376
 LIN,Linde plc - Ordinary Shares,NASDAQ,2026-12-24,touch,508.25,503.41,-0.95,0.822,13.5,1.15,-3.7658,-0.4475,2139266
 NKE,"Nike, Inc. Common Stock",NYSE,2026-12-24,touch,33.29,32.59,-2.12,0.818,6.0,2.59,-0.9552,-0.054,25471434
@@ -84,7 +84,7 @@ SUPA,"Superplanet, Inc. - Common Stock",NASDAQ,2026-12-24,touch,2.73,2.6,-4.89,0
 BCAL,California BanCorp - Common Stock,NASDAQ,2026-12-24,touch,19.93,19.78,-0.77,0.802,7.6,1.03,-0.4193,-0.0297,243700
 CME,CME Group Inc. - Class A Common Stock,NASDAQ,2026-12-24,touch,321.96,318.73,-1.0,0.797,8.0,1.37,2.2377,-0.1954,2010438
 JNJ,Johnson & Johnson Common Stock,NYSE,2026-12-24,touch,257.76,254.69,-1.19,0.796,7.8,1.64,-4.1658,-0.3001,7841616
-MQY,"Blackrock MuniYield Quality Fund, Inc. Common Stock",NYSE,2026-12-24,touch,9.82,9.75,-0.7,0.795,6.6,0.97,-0.1307,-0.008,1254149
+MQY,"Blackrock MuniYield Quality Fund, Inc. Common Stock",NYSE,2026-12-24,touch,9.82,9.75,-0.7,0.795,6.6,0.97,-0.1307,-0.008,1254150
 IXHL,Incannex Healthcare Inc. - Common Stock,NASDAQ,2026-12-24,touch,2.78,2.69,-3.3,0.787,11.0,4.72,0.0433,-0.0053,111134
 CBNK,"Capital Bancorp, Inc. - Common Stock",NASDAQ,2026-12-24,touch,35.54,35.22,-0.91,0.786,9.5,1.31,-1.4697,-0.1276,99626
 PB,"Prosperity Bancshares, Inc. Common Stock",NYSE,2026-12-24,touch,62.64,62.16,-0.77,0.781,9.6,1.14,-2.2592,-0.1972,963312
@@ -112,7 +112,7 @@ AYI,Acuity Inc. Common Stock,NYSE,2026-12-24,touch,313.37,309.99,-1.08,0.73,6.5,
 OGS,"ONE Gas, Inc. Common Stock",NYSE,2026-12-24,touch,85.64,85.1,-0.63,0.729,8.9,1.22,0.7133,-0.0699,684172
 TRU,TransUnion Common Stock,NYSE,2026-12-24,touch,72.61,71.62,-1.37,0.728,9.9,2.68,-1.5676,-0.1406,2599128
 PHG,Koninklijke Philips N.V. NY Registry Shares,NYSE,2026-12-24,touch,29.2,28.92,-0.95,0.727,60.9,1.89,-0.0474,-0.0179,1272370
-NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares,NYSE,2026-12-24,touch,8.13,8.08,-0.59,0.723,7.1,1.2,-0.1587,-0.0105,726541
+NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares,NYSE,2026-12-24,touch,8.13,8.08,-0.59,0.723,7.1,1.2,-0.1587,-0.0105,726542
 BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",NASDAQ,2026-12-24,touch,8.26,8.2,-0.71,0.722,11.9,1.45,-0.2101,-0.0223,322776
 LII,"Lennox International, Inc. Common Stock",NYSE,2026-12-24,touch,356.58,352.36,-1.18,0.72,42.1,2.47,-0.1994,-0.0591,767812
 GIS,"General Mills, Inc. Common Stock",NYSE,2026-12-24,touch,30.93,30.61,-1.04,0.719,10.7,2.18,-1.0565,-0.102,9506490
@@ -120,7 +120,7 @@ GME,GameStop Corporation Common Stock,NYSE,2026-12-24,touch,22.22,21.88,-1.54,0.
 SWK,"Stanley Black & Decker, Inc. Common Stock",NYSE,2026-12-24,touch,102.17,100.91,-1.23,0.718,12.4,2.6,-1.9468,-0.2151,1895466
 NXST,"Nexstar Media Group, Inc. - Common Stock",NASDAQ,2026-12-24,touch,214.86,212.82,-0.95,0.718,12.5,2.0,2.8423,-0.4052,401244
 DAKT,"Daktronics, Inc. - Common Stock",NASDAQ,2026-12-24,touch,14.37,14.16,-1.5,0.716,8.3,3.2,-1.1877,-0.0906,696754
-CASK,"Sempreon, Inc. - Common Stock",NASDAQ,2026-12-24,touch,15.7,15.48,-1.41,0.716,11.3,3.03,-0.2667,-0.0272,214827
+CASK,"Sempreon, Inc. - Common Stock",NASDAQ,2026-12-24,touch,15.7,15.48,-1.41,0.716,11.3,3.03,-0.2667,-0.0272,214828
 SR,Spire Inc. Common Stock,NYSE,2026-12-24,touch,80.09,79.64,-0.56,0.712,11.5,1.22,-1.8196,-0.1874,713168
 KARO,Karooooo Ltd. - Ordinary shares,NASDAQ,2026-12-24,touch,58.81,58.33,-0.81,0.712,7.8,1.79,-0.9946,-0.0722,54778
 FRT,Federal Realty Investment Trust Common Stock,NYSE,2026-12-24,touch,110.4,109.87,-0.48,0.71,17.1,1.07,-0.6848,-0.0999,864798
