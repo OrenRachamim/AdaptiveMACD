@@ -1,0 +1,60 @@
+ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
+WOOF,"Petco Health and Wellness Company, Inc. - Class A Common Stock",NASDAQ,2026-12-28,touch,1.42,1.24,-12.55,0.944,6.3,5.06,-0.3099,-0.0183,4473218
+HSY,The Hershey Company Common Stock,NYSE,2026-12-28,touch,180.25,173.82,-3.57,0.944,8.6,1.87,-0.3624,-0.0288,2045556
+FBIZ,"First Business Financial Services, Inc. - Common Stock",NASDAQ,2026-12-28,touch,65.6,63.99,-2.46,0.944,5.1,1.3,-1.9843,-0.0967,86666
+OBT,"Orange County Bancorp, Inc. - Common Stock",NASDAQ,2026-12-28,touch,33.87,33.03,-2.47,0.944,5.4,1.32,-1.252,-0.0639,53656
+CZNC,Citizens & Northern Corp - Common Stock,NASDAQ,2026-12-28,touch,24.36,23.78,-2.39,0.94,5.5,1.35,-0.7681,-0.0401,70624
+BFC,Bank First Corporation - Common Stock,NASDAQ,2026-12-28,touch,117.39,114.46,-2.5,0.939,6.6,1.42,-7.3448,-0.4553,92666
+COFS,"ChoiceOne Financial Services, Inc. - Common Stock",NASDAQ,2026-12-28,touch,30.97,30.36,-1.98,0.921,5.4,1.27,-1.0518,-0.054,78242
+GILD,"Gilead Sciences, Inc. - Common Stock",NASDAQ,2026-12-28,touch,165.6,160.9,-2.84,0.914,7.1,1.91,-1.8279,-0.1207,7115912
+PDLB,"Ponce Financial Group, Inc. - Common Stock",NASDAQ,2026-12-28,touch,19.72,19.4,-1.64,0.9,7.0,1.23,-0.4678,-0.0308,128600
+PFE,"Pfizer, Inc. Common Stock",NYSE,2026-12-28,touch,26.72,26.16,-2.1,0.898,5.5,1.6,-0.6199,-0.0325,35998944
+STBA,"S&T Bancorp, Inc. - Common Stock",NASDAQ,2026-12-28,touch,44.05,43.35,-1.58,0.896,6.4,1.23,-1.5356,-0.0928,236954
+DUK,Duke Energy Corporation (Holding Company) Common Stock,NYSE,2026-12-28,touch,129.1,127.47,-1.26,0.886,5.0,1.07,-0.195,-0.0094,4491382
+SLGN,Silgan Holdings Inc. Common Stock,NYSE,2026-12-28,touch,38.74,37.86,-2.26,0.886,7.7,1.92,-0.6885,-0.0494,955672
+BMY,Bristol-Myers Squibb Company Common Stock,NYSE,2026-12-28,touch,56.93,55.5,-2.51,0.877,6.6,2.25,-1.5497,-0.0956,12632008
+SBSI,"Southside Bancshares, Inc. Common Stock",NYSE,2026-12-28,touch,28.65,28.15,-1.74,0.873,6.7,1.59,-1.1249,-0.0707,171678
+TRV,"The Travelers Companies, Inc. Common Stock",NYSE,2026-12-28,touch,386.66,381.17,-1.42,0.87,5.7,1.32,-3.855,-0.2067,1576376
+XFLT,XAI Floating Rate & Alternative Income Trust Common Shares of Beneficial Interest,NYSE,2026-12-28,touch,14.66,14.44,-1.48,0.856,5.6,1.47,-0.4452,-0.0238,100622
+PNI,Pimco New York Municipal Income Fund II Common Shares of Beneficial Interest,NYSE,2026-12-28,touch,6.17,6.12,-0.82,0.854,6.8,0.83,-0.0646,-0.0041,98790
+ED,"Consolidated Edison, Inc. Common Stock",NYSE,2026-12-28,touch,117.78,116.38,-1.19,0.853,5.9,1.21,-0.3431,-0.0191,2600200
+BSRR,Sierra Bancorp - Common Stock,NASDAQ,2026-12-28,touch,35.48,35.0,-1.36,0.853,8.0,1.39,-1.4336,-0.1065,73728
+NVO,Novo Nordisk A/S Common Stock,NYSE,2026-12-28,touch,40.55,39.82,-1.81,0.852,18.8,1.85,-0.2453,-0.0388,11306150
+KO,Coca-Cola Company (The) Common Stock,NYSE,2026-12-28,touch,94.86,93.85,-1.07,0.846,10.1,1.14,-0.4311,-0.0395,18998220
+DAKT,"Daktronics, Inc. - Common Stock",NASDAQ,2026-12-28,touch,14.06,13.64,-2.97,0.843,5.5,3.2,-1.1733,-0.0609,693370
+KIM,Kimco Realty Corporation (HC) Common Stock,NYSE,2026-12-28,touch,25.15,24.88,-1.09,0.84,15.7,1.2,-0.0533,-0.0073,6947550
+HOG,"Harley-Davidson, Inc. Common Stock",NYSE,2026-12-28,touch,30.14,29.38,-2.52,0.84,9.8,2.78,-0.748,-0.0666,2531078
+CHCO,City Holding Company - Common Stock,NASDAQ,2026-12-28,touch,123.51,122.61,-0.73,0.819,7.2,0.89,-4.1327,-0.2785,117166
+SIGI,"Selective Insurance Group, Inc. - Common Stock",NASDAQ,2026-12-28,touch,103.13,102.08,-1.02,0.803,9.6,1.35,0.2456,-0.0262,487466
+GME,GameStop Corporation Common Stock,NYSE,2026-12-28,touch,21.5,20.98,-2.4,0.797,7.2,3.28,-1.1282,-0.0757,8192858
+MMM,3M Company Common Stock,NYSE,2026-12-28,touch,189.33,186.57,-1.46,0.795,7.7,2.01,0.6749,-0.0567,3474260
+BHRB,Burke & Herbert Financial Services Corp. - Common Stock,NASDAQ,2026-12-28,touch,64.19,63.6,-0.92,0.795,8.5,1.27,-1.5369,-0.121,145266
+GEHC,GE HealthCare Technologies Inc. - Common Stock,NASDAQ,2026-12-28,touch,80.4,79.29,-1.38,0.79,20.1,1.95,-0.3172,-0.0532,3591106
+WHF,"WhiteHorse Finance, Inc. - Closed End Fund",NASDAQ,2026-12-28,touch,8.42,8.31,-1.25,0.79,11.7,1.77,0.0505,-0.0067,94284
+DSM,"BNY Mellon Strategic Municipal Bond Fund, Inc. Common Stock",NYSE,2026-12-28,touch,5.33,5.29,-0.81,0.789,13.4,1.15,-0.0642,-0.0076,197007
+DIN,"Dine Brands Global, Inc. Common Stock",NYSE,2026-12-28,touch,37.25,36.51,-1.99,0.785,5.4,2.88,0.1736,-0.0098,455256
+NAN,Nuveen New York Quality Municipal Income Fund Common Stock,NYSE,2026-12-28,touch,8.97,8.9,-0.73,0.782,6.0,1.06,-0.2008,-0.0113,257720
+OMAB,Grupo Aeroportuario del Centro Norte S.A.B. de C.V. - American Depositary Shares each representing 8 Series B shares,NASDAQ,2026-12-28,touch,99.43,98.24,-1.2,0.78,5.6,1.77,-1.4325,-0.0762,121136
+WMT,Walmart Inc. - Common Stock,NASDAQ,2026-12-28,touch,124.33,123.18,-0.92,0.779,10.0,1.37,-0.5615,-0.0508,23280544
+AMCR,Amcor plc Ordinary Shares,NYSE,2026-12-28,touch,41.24,40.75,-1.19,0.779,7.5,1.76,-0.9621,-0.0675,3686274
+THG,Hanover Insurance Group Inc,NYSE,2026-12-28,touch,227.49,225.48,-0.88,0.779,8.9,1.32,-4.3118,-0.353,277336
+GLRE,"Greenlight Reinsurance, Ltd. - Class A Ordinary Shares",NASDAQ,2026-12-28,touch,15.16,15.01,-1.01,0.776,8.6,1.51,-0.2301,-0.0183,113938
+BWMX,"Betterware de Mexico, S.A.P.I. de C.V. Ordinary Shares",NYSE,2026-12-28,touch,13.77,13.6,-1.22,0.776,6.6,1.84,-0.6284,-0.0387,106702
+DLTR,"Dollar Tree, Inc. - Common Stock",NASDAQ,2026-12-28,touch,153.58,150.57,-1.96,0.767,7.2,3.08,2.3142,-0.1808,2294186
+IMMX,"Immix Biopharma, Inc. - Common Stock",NASDAQ,2026-12-28,touch,6.18,6.02,-2.62,0.765,6.7,4.16,-0.4737,-0.0296,1382368
+REG,Regency Centers Corporation - Common Stock,NASDAQ,2026-12-28,touch,73.84,73.34,-0.68,0.763,11.0,1.09,-0.4344,-0.043,1935170
+WM,"Waste Management, Inc. Common Stock",NYSE,2026-12-28,touch,242.98,240.89,-0.86,0.762,37.4,1.38,0.1892,-0.113,2094318
+AKR,Acadia Realty Trust Common Stock,NYSE,2026-12-28,touch,20.07,19.91,-0.8,0.756,21.3,1.32,-0.038,-0.0067,1359498
+DLB,Dolby Laboratories Common Stock,NYSE,2026-12-28,touch,50.56,50.08,-0.95,0.755,5.7,1.58,-2.1253,-0.1138,1075492
+LEO,"BNY Mellon Strategic Municipals, Inc. Common Stock",NYSE,2026-12-28,touch,5.62,5.58,-0.71,0.747,10.2,1.24,-0.0691,-0.0064,276489
+OGG,Osisko Gold Group Inc. Common Shares,NYSE,2026-12-28,touch,1.83,1.79,-1.98,0.74,5.3,3.6,-0.1057,-0.0053,1813820
+ES,Eversource Energy (D/B/A) Common Stock,NYSE,2026-12-28,touch,70.41,69.94,-0.67,0.739,21.3,1.22,-0.2556,-0.0449,3045818
+EPM,"Evolution Petroleum Corporation, Inc. Common Stock",NYSE American,2026-12-28,touch,3.38,3.34,-1.23,0.733,6.7,2.32,-0.034,-0.0021,454024
+KNSL,"Kinsale Capital Group, Inc. Common Stock",NYSE,2026-12-28,touch,410.87,406.92,-0.96,0.732,5.3,1.84,3.4136,-0.1906,238408
+UVE,UNIVERSAL INSURANCE HOLDINGS INC Common Stock,NYSE,2026-12-28,touch,44.38,44.01,-0.83,0.731,5.6,1.6,-0.8113,-0.0433,215490
+EIC,Eagle Point Income Company Common Shares of Beneficial Interest,NYSE,2026-12-28,touch,8.53,8.47,-0.7,0.728,9.1,1.37,-0.1421,-0.0118,131784
+PCQ,PIMCO California Municipal Income Fund Common Stock,NYSE,2026-12-28,touch,7.66,7.63,-0.45,0.723,6.7,0.91,-0.0899,-0.0056,282412
+NWL,Newell Brands Inc. - Common Stock,NASDAQ,2026-12-28,touch,5.65,5.53,-2.18,0.72,18.8,4.55,-0.1251,-0.0198,6660916
+TRI,Thomson Reuters Corp - Common Shares,NASDAQ,2026-12-28,touch,102.2,100.85,-1.33,0.719,8.1,2.79,-2.0513,-0.1529,1629470
+CPB,The Campbell's Company - Common Stock,NASDAQ,2026-12-28,touch,21.28,21.04,-1.12,0.713,18.1,2.45,-0.6232,-0.0955,6342490
+CREX,"Creative Realities, Inc. - Common Stock",NASDAQ,2026-12-28,touch,1.71,1.68,-1.75,0.711,6.7,3.89,-0.0947,-0.0059,71194
