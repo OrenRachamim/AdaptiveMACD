@@ -1,0 +1,32 @@
+ticker,name,exchange,date,mode,close,target_price,required_change_pct,prob,gap_pct_of_signal,daily_vol_pct,macd,hist,avg_volume_50d
+SRCE,1st Source Corporation - Common Stock,NASDAQ,2026-12-29,touch,75.84,74.31,-2.02,0.944,5.8,1.11,-2.7668,-0.1506,123122
+RBCAA,"Republic Bancorp, Inc. - Class A Common Stock",NASDAQ,2026-12-29,touch,75.14,73.03,-2.81,0.944,5.5,1.39,-3.9613,-0.2074,99236
+JOUT,Johnson Outdoors Inc. - Class A Common Stock,NASDAQ,2026-12-29,touch,26.03,23.37,-10.23,0.944,6.6,4.73,-5.3764,-0.3331,65440
+HMN,Horace Mann Educators Corporation Common Stock,NYSE,2026-12-29,touch,46.74,45.68,-2.27,0.906,5.6,1.62,-1.1903,-0.0626,310608
+AVA,Avista Corporation Common Stock,NYSE,2026-12-29,touch,36.61,36.0,-1.66,0.891,5.4,1.34,-0.7251,-0.0371,769612
+LZB,La-Z-Boy Incorporated Common Stock,NYSE,2026-12-29,touch,22.12,21.47,-2.93,0.887,6.1,2.46,-2.0087,-0.115,738228
+TRST,TrustCo Bank Corp NY - Common Stock,NASDAQ,2026-12-29,touch,48.14,47.42,-1.5,0.886,6.3,1.27,-2.0329,-0.1209,133234
+FRSH,Freshworks Inc. - Class A Common Stock,NASDAQ,2026-12-29,touch,10.75,10.41,-3.17,0.879,6.4,2.81,-0.6072,-0.0363,4633046
+SERA,"Sera Prognostics, Inc. - Class A Common Stock",NASDAQ,2026-12-29,touch,1.31,1.25,-4.59,0.875,6.1,4.14,-0.1588,-0.0092,53110
+MIY,"Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock",NYSE,2026-12-29,touch,11.33,11.18,-1.31,0.871,9.2,1.2,-0.1998,-0.0169,79506
+PK,Park Hotels & Resorts Inc. Common Stock ,NYSE,2026-12-29,touch,16.73,16.38,-2.07,0.854,101.3,2.09,-0.0112,-0.0056,3504396
+DMRC,Digimarc Corporation - Common Stock,NASDAQ,2026-12-29,touch,3.36,3.14,-6.42,0.842,6.0,6.99,-0.786,-0.0445,231642
+KBH,KB Home Common Stock,NYSE,2026-12-29,touch,39.93,38.9,-2.58,0.84,6.6,2.84,-2.0735,-0.1277,1337154
+LAW,"CS Disco, Inc. Common Stock",NYSE,2026-12-29,touch,6.25,6.06,-3.08,0.833,13.2,3.52,0.0419,-0.0064,350266
+NWN,Northwest Natural Holding Company Common Stock,NYSE,2026-12-29,touch,48.78,48.3,-0.99,0.831,8.2,1.15,-0.7044,-0.0533,314502
+DLTH,Duluth Holdings Inc. - Class B Common Stock,NASDAQ,2026-12-29,touch,2.65,2.55,-3.74,0.826,6.6,4.41,-0.3316,-0.0207,113206
+HOFT,Hooker Furnishings Corporation - Common Stock,NASDAQ,2026-12-29,touch,12.23,11.9,-2.72,0.821,5.4,3.29,-0.4581,-0.0234,85678
+CCS,"Century Communities, Inc. Common Stock",NYSE,2026-12-29,touch,42.86,41.84,-2.39,0.811,5.6,3.02,-2.5475,-0.1348,351038
+ACN,Accenture plc Class A Ordinary Shares (Ireland),NYSE,2026-12-29,touch,230.71,225.59,-2.22,0.804,8.6,2.92,-3.5435,-0.2804,5545350
+VKI,Invesco Advantage Municipal Income Trust II Common Shares of Beneficial Interest (DE),NYSE American,2026-12-29,touch,7.24,7.16,-1.11,0.801,6.6,1.49,-0.2493,-0.0155,301656
+COST,Costco Wholesale Corporation - Common Stock,NASDAQ,2026-12-29,touch,1056.83,1047.77,-0.86,0.789,10.9,1.22,-4.2545,-0.4181,2373734
+NSP,"Insperity, Inc. Common Stock",NYSE,2026-12-29,touch,43.41,42.35,-2.43,0.786,6.2,3.5,-1.7462,-0.1027,415592
+WGO,"Winnebago Industries, Inc. Common Stock",NYSE,2026-12-29,touch,23.82,23.2,-2.59,0.77,9.6,4.0,-1.8931,-0.1658,904800
+TSN,"Tyson Foods, Inc. Common Stock",NYSE,2026-12-29,touch,64.55,63.85,-1.08,0.764,5.3,1.72,0.6805,-0.0382,3928094
+ARCT,Arcturus Therapeutics Holdings Inc. - Common Stock,NASDAQ,2026-12-29,touch,8.1,7.79,-3.79,0.736,6.8,7.05,-0.4189,-0.0265,630170
+CRH,CRH PLC Ordinary Shares,NYSE,2026-12-29,touch,88.07,86.93,-1.29,0.735,5.4,2.43,-1.3017,-0.0665,4817142
+RLI,RLI Corp. Common Stock (DE),NYSE,2026-12-29,touch,61.85,61.3,-0.9,0.732,8.3,1.71,-1.508,-0.1161,860082
+WH,"Wyndham Hotels & Resorts, Inc. Common Stock ",NYSE,2026-12-29,touch,76.44,75.71,-0.95,0.727,6.8,1.89,-0.6936,-0.0439,1209784
+BBWI,"Bath & Body Works, Inc.",NYSE,2026-12-29,touch,13.5,13.25,-1.82,0.724,6.7,3.7,-1.4801,-0.0933,6983976
+CRSP,CRISPR Therapeutics AG - Common Shares,NASDAQ,2026-12-29,touch,39.86,39.16,-1.75,0.717,5.2,3.75,-1.5609,-0.0768,1852264
+TDC,Teradata Corporation Common Stock,NYSE,2026-12-29,touch,32.72,32.34,-1.15,0.712,8.6,2.54,-0.5461,-0.0431,1870672
