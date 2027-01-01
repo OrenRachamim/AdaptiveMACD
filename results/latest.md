@@ -1,19 +1,20 @@
-# Daily MACD touch forecast - 2026-12-31
+# Daily MACD touch forecast - 2027-01-01
 
 Stocks whose daily MACD is below its signal line and is likely (>= 70%) to touch (gap <= 5% of |signal|) or cross it at the next close. Required change = move from the last close to the target price.
 
-**11 stocks**
+**12 stocks**
 
 | Ticker | Name | Close | Target close | Required change | Probability | Gap today |
 |---|---|---:|---:|---:|---:|---:|
-| AUC | ATIF Holdings Limited - Ordinary Shares | 2.99 | 1.83 | -38.77% | 94% | 5.6% |
-| IMDX | Insight Molecular Diagnostics Inc. - Com | 1.53 | 1.34 | -12.18% | 94% | 5.3% |
-| VNCE | Vince Holding Corp. - Common Stock | 5.88 | 5.38 | -8.43% | 92% | 6.0% |
-| RICK | RCI Hospitality Holdings, Inc. - Common  | 22.22 | 21.51 | -3.18% | 89% | 7.8% |
-| ANNX | Annexon, Inc. - common stock | 1.58 | 1.41 | -10.70% | 89% | 6.3% |
-| BBWI | Bath & Body Works, Inc. | 13.21 | 12.77 | -3.32% | 85% | 5.1% |
-| USEA | United Maritime Corporation - Common Sto | 3.57 | 3.45 | -3.27% | 80% | 7.4% |
-| AGYS | Agilysys, Inc. - Common Stock | 107.15 | 105.56 | -1.49% | 77% | 6.9% |
-| HCAC | Hall Chadwick Acquisition Corp. - Class  | 6.47 | 6.19 | -4.20% | 74% | 6.6% |
-| WGO | Winnebago Industries, Inc. Common Stock | 22.79 | 22.32 | -2.08% | 73% | 6.4% |
-| TXRH | Texas Roadhouse, Inc. - Common Stock | 185.46 | 183.32 | -1.15% | 73% | 21.0% |
+| TVGN | Tevogen Inc. - Common Stock | 1.14 | 0.73 | -35.82% | 94% | 6.9% |
+| VERU | Veru Inc. - Common Stock | 1.4 | 1.29 | -7.52% | 92% | 6.2% |
+| MLKN | MillerKnoll, Inc. - Common Stock | 13.14 | 12.53 | -4.66% | 88% | 5.8% |
+| RERE | ATRenew Inc. American Depositary Shares  | 3.94 | 3.82 | -3.09% | 87% | 13.9% |
+| NERV | Minerva Neurosciences, Inc - Common Stoc | 1.89 | 1.77 | -6.21% | 86% | 5.6% |
+| EGAN | eGain Corporation - Common Stock | 4.61 | 4.49 | -2.70% | 83% | 5.7% |
+| FGC | FG Communities Holdings Inc. - Common St | 4.5 | 4.23 | -6.01% | 80% | 7.4% |
+| GLOB | Globant S.A. Common Shares | 40.9 | 39.93 | -2.38% | 78% | 5.4% |
+| PLBC | Plumas Bancorp - Common Stock | 50.4 | 50.0 | -0.79% | 77% | 6.4% |
+| TRST | TrustCo Bank Corp NY - Common Stock | 46.87 | 46.49 | -0.82% | 76% | 5.4% |
+| BJ | BJ's Wholesale Club Holdings, Inc. Commo | 94.36 | 93.37 | -1.05% | 76% | 6.6% |
+| HUBG | Hub Group, Inc. - Class A Common Stock | 17.92 | 17.61 | -1.73% | 73% | 5.1% |
